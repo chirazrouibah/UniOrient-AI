@@ -11,3 +11,6 @@ frontend/dist/
 # Secrets locaux
 .env
 .env.*
+
+# Fichiers de sortie générés (zips envoyés par Claude)
+Claude outputs/
