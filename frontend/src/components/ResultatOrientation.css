@@ -1,0 +1,27 @@
+.orientation-result .orientation-message {
+  margin: 8px 0 0;
+}
+
+.orientation-moyennes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+  margin: 16px 0 8px;
+}
+
+.orientation-carte {
+  border: 1px solid rgba(127, 127, 127, 0.35);
+  border-radius: 12px;
+  padding: 12px;
+}
+
+.orientation-nom {
+  margin: 0;
+  font-size: 0.85rem;
+}
+
+.orientation-valeur {
+  margin: 4px 0 0;
+  font-size: 1.6rem;
+  font-weight: 700;
+}

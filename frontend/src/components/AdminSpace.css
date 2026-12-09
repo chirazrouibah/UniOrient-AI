@@ -1,0 +1,637 @@
+/* Espace admin : même style que les autres espaces, avec une barre latérale plus large
+   et un tableau qui tient dans l'écran (texte qui passe à la ligne) */
+
+.space-page.admin-page {
+  width: min(calc(100vw - 32px), 1280px);
+}
+
+@media (min-width: 700px) {
+  .admin-page .student-layout {
+    grid-template-columns: 320px minmax(0, 1fr);
+  }
+}
+
+.admin-panel {
+  min-width: 0;
+  padding: 28px;
+}
+
+.admin-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 14px;
+}
+
+.admin-stat {
+  display: grid;
+  gap: 4px;
+  padding: 18px;
+  border-radius: 16px;
+  border: 1px solid var(--muted);
+  background: var(--card);
+}
+
+.admin-stat-value {
+  font-size: 2rem;
+  font-weight: 800;
+  background: linear-gradient(90deg, var(--accent-1), var(--accent-2));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.admin-stat-label {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.admin-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 8px;
+  font-size: 0.95rem;
+}
+
+.admin-table thead th {
+  padding: 6px 12px;
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.admin-table tbody td {
+  padding: 14px 12px;
+  border-top: 1px solid var(--muted);
+  border-bottom: 1px solid var(--muted);
+  background: var(--card);
+  vertical-align: middle;
+  text-align: left;
+  white-space: normal;
+}
+
+.admin-table tbody td:first-child {
+  border-left: 1px solid var(--muted);
+  border-radius: 14px 0 0 14px;
+}
+
+.admin-table tbody td:last-child {
+  border-right: 1px solid var(--muted);
+  border-radius: 0 14px 14px 0;
+}
+
+.admin-table tbody tr:hover td {
+  background: rgba(124, 58, 237, 0.08);
+}
+
+.stu-name {
+  font-weight: 700;
+}
+
+.matricule {
+  color: var(--muted);
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.tag {
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--accent-1);
+  font-size: 0.8rem;
+  color: var(--text);
+}
+
+.grade-badge {
+  display: inline-block;
+  min-width: 46px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--accent-1), var(--accent-2));
+  color: #fff;
+  font-weight: 700;
+  text-align: center;
+}
+
+.grade-none {
+  color: var(--muted);
+  font-style: italic;
+}
+
+/* Pleine largeur, barre latérale collée à gauche (sans espace vide) */
+.hero:has(> .admin-page) {
+  place-content: stretch;
+}
+
+
+.space-page.admin-page {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+}
+
+/* Un peu plus d'espace à gauche de la barre latérale (admin seulement) */
+.app-shell:has(.admin-page) {
+  padding-left: 28px;
+}
+
+/* Accueil admin : style 3D (sphère 3D + statistiques qui se soulèvent au survol) */
+.admin-accueil {
+  gap: 22px;
+}
+
+.admin-hero {
+  display: grid;
+  gap: 20px;
+  align-items: center;
+}
+
+.admin-title {
+  margin: 0;
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  background: linear-gradient(90deg, var(--accent-1), var(--accent-2), var(--accent-3));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.admin-subtitle {
+  margin: 4px 0 10px;
+  color: var(--muted);
+  font-size: 1.05rem;
+  font-style: italic;
+}
+
+/* Sphère 3D au-dessus du menu, dans la barre latérale */
+.admin-side-orb {
+  display: grid;
+  justify-items: center;
+}
+
+.admin-side-orb .orb-wrapper {
+  width: 100%;
+}
+
+.admin-side-orb .orb-canvas {
+  height: 240px;
+}
+
+.admin-stats {
+  perspective: 900px;
+}
+
+.admin-stat {
+  transform-style: preserve-3d;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  box-shadow: 0 10px 28px rgba(124, 58, 237, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+}
+
+.admin-stat:hover {
+  transform: perspective(700px) rotateX(8deg) rotateY(-8deg) translateZ(14px);
+  box-shadow: 0 22px 40px rgba(219, 39, 119, 0.25), inset 0 0 0 1px rgba(124, 58, 237, 0.35);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .admin-stat,
+  .admin-stat:hover {
+    transition: none;
+    transform: none;
+  }
+}
+
+/* Titre et bouton "Mode nuit" sur la même ligne */
+.admin-greeting-row {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+/* Style sombre bleu nuit (uniquement en mode nuit) */
+:root[data-theme="dark"] .admin-page .student-sidebar,
+:root[data-theme="dark"] .admin-page .student-panel {
+  background: linear-gradient(160deg, rgba(12, 20, 48, 0.94), rgba(6, 10, 26, 0.94));
+  border: 1px solid rgba(59, 130, 246, 0.45);
+  box-shadow: 0 0 28px rgba(59, 130, 246, 0.22), inset 0 1px 0 rgba(147, 197, 253, 0.12);
+}
+
+:root[data-theme="dark"] .admin-page .nav-btn {
+  background: rgba(15, 23, 42, 0.7);
+  border: 1px solid rgba(59, 130, 246, 0.35);
+  color: #e2e8f0;
+}
+
+:root[data-theme="dark"] .admin-page .nav-btn.nav-active {
+  background: linear-gradient(90deg, #2563eb, #0ea5e9);
+  border-color: transparent;
+  color: #fff;
+  box-shadow: 0 0 18px rgba(14, 165, 233, 0.45);
+}
+
+:root[data-theme="dark"] .admin-page .admin-stat {
+  background: linear-gradient(135deg, rgba(37, 99, 235, 0.18), rgba(14, 165, 233, 0.08));
+  border: 1px solid rgba(59, 130, 246, 0.4);
+}
+
+/* "Bonjour administrateur" au centre de la ligne (le bouton Mode nuit reste à droite) */
+.admin-greeting-row > div:first-child {
+  flex: 1;
+  text-align: center;
+}
+
+/* Bouton Mode nuit à sa taille normale */
+.admin-greeting-row .theme-toggle {
+  flex: 0 0 auto;
+  width: auto;
+}
+
+/* La barre latérale reste dans sa colonne (ne déborde plus sur le contenu) */
+.admin-page .student-layout > .student-side {
+  min-width: 0;
+  width: 100%;
+}
+
+.admin-sidebar {
+  min-width: 0;
+  width: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.admin-side-orb,
+.admin-side-orb .orb-wrapper,
+.admin-side-orb .orb-canvas {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.admin-side-orb canvas {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+/* Colonne droite : bannière "Système d'orientation" + contenu */
+.admin-main {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+  align-content: start;
+}
+
+.admin-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 22px 28px;
+  border-radius: 22px;
+  border: 1px solid var(--muted);
+  background: var(--card);
+  backdrop-filter: blur(12px);
+}
+
+.admin-banner h2 {
+  margin: 0;
+  font-size: clamp(1.8rem, 3.2vw, 2.6rem);
+  background: linear-gradient(90deg, var(--accent-1), var(--accent-2), var(--accent-3));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.admin-banner p {
+  margin: 6px 0 0;
+  color: var(--muted);
+  font-size: 0.98rem;
+}
+
+.admin-banner .theme-toggle {
+  flex: 0 0 auto;
+}
+
+:root[data-theme="dark"] .admin-page .admin-banner {
+  background: linear-gradient(160deg, rgba(12, 20, 48, 0.94), rgba(6, 10, 26, 0.94));
+  border: 1px solid rgba(59, 130, 246, 0.45);
+  box-shadow: 0 0 28px rgba(59, 130, 246, 0.22), inset 0 1px 0 rgba(147, 197, 253, 0.12);
+}
+
+/* Mode blanc : textes de l'espace admin en noir (pas en gris) */
+:root[data-theme="light"] .admin-page p:not(.status-error):not(.status-success),
+:root[data-theme="light"] .admin-page .admin-stat-label,
+:root[data-theme="light"] .admin-page .panel-hint,
+:root[data-theme="light"] .admin-page .panel-note,
+:root[data-theme="light"] .admin-page .matricule,
+:root[data-theme="light"] .admin-page .grade-none {
+  color: #000;
+}
+
+/* ---------- Graphiques de l'accueil admin ---------- */
+
+.admin-charts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 16px;
+  margin-top: 18px;
+}
+
+.chart-card {
+  margin: 0;
+  padding: 18px;
+  border-radius: 16px;
+  border: 1px solid var(--muted);
+  background: var(--card);
+  min-width: 0;
+}
+
+.chart-card h3 {
+  margin: 0 0 4px;
+  font-size: 1.05rem;
+  color: var(--text);
+}
+
+.chart-note {
+  margin: 0 0 10px;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.chart-row,
+.chart-axis {
+  display: grid;
+  grid-template-columns: minmax(120px, 180px) 1fr 84px;
+  align-items: center;
+  gap: 12px;
+}
+
+.chart-row {
+  padding: 6px 0;
+}
+
+.chart-label {
+  display: flex;
+  flex-direction: column;
+  color: var(--text);
+  font-size: 0.92rem;
+}
+
+.chart-label small {
+  color: var(--muted);
+  font-size: 0.76rem;
+}
+
+.chart-track {
+  position: relative;
+  height: 18px;
+  border-radius: 4px;
+  background: color-mix(in srgb, var(--muted) 14%, transparent);
+}
+
+/* Couleurs fixes par élément (IA / GL / CYS, ou les 3 modules), validées avec validate_palette.js */
+.admin-charts {
+  --c-1: #7c3aed;
+  --c-2: #06b6d4;
+  --c-3: #db2777;
+}
+
+:root[data-theme="dark"] .admin-charts {
+  --c-1: #8b5cf6;
+  --c-2: #06a5c8;
+  --c-3: #e0457b;
+}
+
+.chart-bar {
+  height: 18px;
+  border-radius: 0 4px 4px 0;
+}
+
+.chart-bar.slot-1 {
+  background: var(--c-1);
+}
+
+.chart-bar.slot-2 {
+  background: var(--c-2);
+}
+
+.chart-bar.slot-3 {
+  background: var(--c-3);
+}
+
+.chart-value {
+  color: var(--text);
+  font-weight: 600;
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.chart-axis {
+  margin-top: 4px;
+}
+
+.chart-ticks {
+  position: relative;
+  height: 16px;
+}
+
+.chart-ticks span {
+  position: absolute;
+  transform: translateX(-50%);
+  font-size: 0.74rem;
+  color: var(--muted);
+}
+
+.chart-table {
+  margin-top: 12px;
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+
+.chart-table summary {
+  cursor: pointer;
+}
+
+.chart-table table {
+  width: 100%;
+  margin-top: 8px;
+  border-collapse: collapse;
+  color: var(--text);
+}
+
+.chart-table th,
+.chart-table td {
+  padding: 6px 8px;
+  text-align: left;
+  border-bottom: 1px solid color-mix(in srgb, var(--muted) 25%, transparent);
+}
+
+.chart-table th:not(:first-child),
+.chart-table td:not(:first-child) {
+  text-align: right;
+}
+
+:root[data-theme="light"] .chart-card,
+:root[data-theme="light"] .admin-stat {
+  background: #ffffff;
+  border: 1.5px solid color-mix(in srgb, var(--accent-1) 40%, transparent);
+  box-shadow: 0 12px 28px -16px rgba(124, 58, 237, 0.5);
+}
+
+:root[data-theme="light"] .chart-card h3,
+:root[data-theme="light"] .chart-label,
+:root[data-theme="light"] .chart-value,
+:root[data-theme="light"] .chart-table table {
+  color: #0f0c26;
+  font-weight: 600;
+}
+
+:root[data-theme="light"] .chart-note,
+:root[data-theme="light"] .chart-label small,
+:root[data-theme="light"] .chart-table {
+  color: #4a4670;
+}
+
+@media (max-width: 560px) {
+  .chart-row,
+  .chart-axis {
+    grid-template-columns: 1fr 56px;
+  }
+
+  .chart-row .chart-label {
+    grid-column: 1 / -1;
+  }
+
+  .chart-axis > span:first-child,
+  .chart-axis > span:last-child {
+    display: none;
+  }
+}
+
+/* ---------- Animations et 3D : accueil admin ---------- */
+
+.admin-accueil {
+  position: relative;
+  isolation: isolate;
+  --c-1: #7c3aed;
+  --c-2: #06b6d4;
+  --c-3: #db2777;
+}
+
+:root[data-theme="dark"] .admin-accueil {
+  --c-1: #8b5cf6;
+  --c-2: #06a5c8;
+  --c-3: #e0457b;
+}
+
+.accueil-bg {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: 16px;
+  pointer-events: none;
+  opacity: 0.45;
+  background:
+    radial-gradient(circle at 20% 30%, color-mix(in srgb, var(--c-1) 35%, transparent), transparent 42%),
+    radial-gradient(circle at 80% 70%, color-mix(in srgb, var(--c-2) 30%, transparent), transparent 42%),
+    radial-gradient(circle at 50% 110%, color-mix(in srgb, var(--c-3) 28%, transparent), transparent 48%);
+  background-size: 160% 160%;
+  animation: accueil-drift 16s ease-in-out infinite alternate;
+}
+
+@keyframes accueil-drift {
+  from { background-position: 0% 0%; }
+  to { background-position: 100% 100%; }
+}
+
+/* Carte 3D : l'inclinaison est calculée en JS (variables --rx et --ry) */
+.tilt {
+  transform-style: preserve-3d;
+  transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+  transition: transform 0.25s ease;
+  will-change: transform;
+}
+
+.tilt > .admin-stat,
+.tilt > .chart-card {
+  position: relative;
+  height: 100%;
+  box-shadow: 0 18px 40px -22px rgba(0, 0, 0, 0.5);
+}
+
+/* Barres qui grandissent à l'ouverture */
+.chart-bar {
+  transform-origin: left center;
+  animation: bar-grow 1s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+@keyframes bar-grow {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .accueil-bg,
+  .chart-bar {
+    animation: none;
+  }
+
+  .tilt {
+    transform: none;
+    transition: none;
+  }
+}
+
+/* ---------- Mode clair admin : lignes et écriture plus fortes ---------- */
+
+:root[data-theme="light"] .admin-page .student-sidebar {
+  border: 2px solid color-mix(in srgb, var(--accent-1) 50%, transparent);
+  box-shadow: 0 16px 36px -22px rgba(124, 58, 237, 0.55);
+}
+
+:root[data-theme="light"] .admin-page .nav-btn {
+  font-weight: 700;
+  color: #0f0c26;
+  border: 2px solid color-mix(in srgb, var(--accent-1) 55%, transparent);
+}
+
+:root[data-theme="light"] .admin-page .nav-btn.nav-active {
+  border-color: transparent;
+  font-weight: 800;
+  color: #fff;
+}
+
+:root[data-theme="light"] .admin-page .admin-stat,
+:root[data-theme="light"] .admin-page .chart-card {
+  border: 2px solid color-mix(in srgb, var(--accent-1) 55%, transparent);
+}
+
+:root[data-theme="light"] .admin-page .admin-stat-label,
+:root[data-theme="light"] .admin-page .chart-label,
+:root[data-theme="light"] .admin-page .chart-card h3,
+:root[data-theme="light"] .admin-page .chart-table table {
+  font-weight: 700;
+  color: #0f0c26;
+}
+
+:root[data-theme="light"] .admin-page .chart-note {
+  font-weight: 600;
+  color: #3b3760;
+}

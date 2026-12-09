@@ -1,0 +1,13 @@
+# Dépendances et environnements locaux
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+frontend/dist/
+
+# Fichiers de sauvegarde créés pendant le travail
+*.bak-avant-*
+
+# Secrets locaux
+.env
+.env.*

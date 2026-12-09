@@ -1,0 +1,67 @@
+/* Tableau de comparaison court : une ligne par critère, une puce par point.
+   Le conteneur .admin-table-wrap gère le défilement horizontal sur téléphone. */
+.comparaison-panel .admin-table tbody td {
+  min-width: 200px;
+  vertical-align: top;
+}
+
+.comparaison-panel .admin-table tbody td:first-child {
+  min-width: 150px;
+}
+
+.comparaison-liste {
+  margin: 0;
+  padding-left: 16px;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.comparaison-liste li + li {
+  margin-top: 6px;
+}
+
+/* Couleurs : une teinte par approche, pour l'en-tête et les puces de sa colonne */
+.comparaison-panel thead th.cmp-th-critere {
+  color: #94a3b8;
+  box-shadow: inset 0 -3px 0 #94a3b8;
+}
+
+.comparaison-panel thead th.cmp-th-classique {
+  color: #a855f7;
+  box-shadow: inset 0 -3px 0 #a855f7;
+}
+
+.comparaison-panel thead th.cmp-th-defaut {
+  color: #ec4899;
+  box-shadow: inset 0 -3px 0 #ec4899;
+}
+
+.comparaison-panel thead th.cmp-th-floue {
+  color: #06b6d4;
+  box-shadow: inset 0 -3px 0 #06b6d4;
+}
+
+.comparaison-panel .cmp-cell-classique li::marker {
+  color: #a855f7;
+}
+
+.comparaison-panel .cmp-cell-defaut li::marker {
+  color: #ec4899;
+}
+
+.comparaison-panel .cmp-cell-floue li::marker {
+  color: #06b6d4;
+}
+
+/* Ligne des différences d'éligibilité : mise en évidence en ambre */
+.comparaison-panel tr.cmp-ligne-accent td {
+  background: rgba(245, 158, 11, 0.12);
+}
+
+.comparaison-panel tr.cmp-ligne-accent td:first-child {
+  box-shadow: inset 4px 0 0 #f59e0b;
+}
+
+.comparaison-panel tr.cmp-ligne-accent .stu-name {
+  color: #f59e0b;
+}

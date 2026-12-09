@@ -1,0 +1,2330 @@
+[
+  {
+    "nom": "Profil test 1",
+    "notes": {
+      "algo": 17,
+      "prog": 12,
+      "maths": 16
+    },
+    "interets": [
+      "IA"
+    ],
+    "evaluations": [
+      {
+        "code": "IA",
+        "label": "Intelligence Artificielle",
+        "entrees": {
+          "algo": 17,
+          "maths": 16,
+          "interet": 1.0
+        },
+        "variables_utilisees": [
+          "algo",
+          "maths",
+          "interet"
+        ],
+        "statut": "ok",
+        "degre": 78.36,
+        "interpretation": "Très bonne adéquation",
+        "etiquette": "bonne",
+        "regles_activees": [
+          {
+            "id": "R27",
+            "p": "eleve",
+            "s": "eleve",
+            "i": "eleve",
+            "sortie": "excellente",
+            "texte": "SI niveau en algorithmique est eleve ET niveau en mathématiques est eleve ET intérêt pour la spécialité est eleve ALORS adéquation IA est excellente",
+            "force": 0.6
+          },
+          {
+            "id": "R24",
+            "p": "eleve",
+            "s": "moyen",
+            "i": "eleve",
+            "sortie": "excellente",
+            "texte": "SI niveau en algorithmique est eleve ET niveau en mathématiques est moyen ET intérêt pour la spécialité est eleve ALORS adéquation IA est excellente",
+            "force": 0.4
+          },
+          {
+            "id": "R15",
+            "p": "moyen",
+            "s": "moyen",
+            "i": "eleve",
+            "sortie": "bonne",
+            "texte": "SI niveau en algorithmique est moyen ET niveau en mathématiques est moyen ET intérêt pour la spécialité est eleve ALORS adéquation IA est bonne",
+            "force": 0.3
+          },
+          {
+            "id": "R18",
+            "p": "moyen",
+            "s": "eleve",
+            "i": "eleve",
+            "sortie": "bonne",
+            "texte": "SI niveau en algorithmique est moyen ET niveau en mathématiques est eleve ET intérêt pour la spécialité est eleve ALORS adéquation IA est bonne",
+            "force": 0.3
+          }
+        ],
+        "fuzzification": {
+          "algo": {
+            "faible": 0.0,
+            "moyen": 0.3,
+            "eleve": 0.7
+          },
+          "maths": {
+            "faible": 0.0,
+            "moyen": 0.4,
+            "eleve": 0.6
+          },
+          "interet": {
+            "faible": 0.0,
+            "moyen": 0.0,
+            "eleve": 1.0
+          }
+        },
+        "rang": 1
+      },
+      {
+        "code": "GL",
+        "label": "Génie Logiciel",
+        "entrees": {
+          "prog": 12,
+          "algo": 17,
+          "interet": 0.0
+        },
+        "variables_utilisees": [
+          "prog",
+          "algo",
+          "interet"
+        ],
+        "statut": "ok",
+        "degre": 46.57,
+        "interpretation": "Adéquation moyenne",
+        "etiquette": "moyenne",
+        "regles_activees": [
+          {
+            "id": "R16",
+            "p": "moyen",
+            "s": "eleve",
+            "i": "faible",
+            "sortie": "moyenne",
+            "texte": "SI niveau en programmation est moyen ET niveau en algorithmique est eleve ET intérêt pour la spécialité est faible ALORS adéquation GL est moyenne",
+            "force": 0.7
+          },
+          {
+            "id": "R13",
+            "p": "moyen",
+            "s": "moyen",
+            "i": "faible",
+            "sortie": "moyenne",
+            "texte": "SI niveau en programmation est moyen ET niveau en algorithmique est moyen ET intérêt pour la spécialité est faible ALORS adéquation GL est moyenne",
+            "force": 0.3
+          },
+          {
+            "id": "R22",
+            "p": "eleve",
+            "s": "moyen",
+            "i": "faible",
+            "sortie": "moyenne",
+            "texte": "SI niveau en programmation est eleve ET niveau en algorithmique est moyen ET intérêt pour la spécialité est faible ALORS adéquation GL est moyenne",
+            "force": 0.2
+          },
+          {
+            "id": "R25",
+            "p": "eleve",
+            "s": "eleve",
+            "i": "faible",
+            "sortie": "bonne",
+            "texte": "SI niveau en programmation est eleve ET niveau en algorithmique est eleve ET intérêt pour la spécialité est faible ALORS adéquation GL est bonne",
+            "force": 0.2
+          }
+        ],
+        "fuzzification": {
+          "prog": {
+            "faible": 0.0,
+            "moyen": 0.8,
+            "eleve": 0.2
+          },
+          "algo": {
+            "faible": 0.0,
+            "moyen": 0.3,
+            "eleve": 0.7
+          },
+          "interet": {
+            "faible": 1.0,
+            "moyen": 0.0,
+            "eleve": 0.0
+          }
+        },
+        "rang": 2
+      },
+      {
+        "code": "CYS",
+        "label": "Cybersécurité",
+        "entrees": {
+          "algo": 17,
+          "prog": 12,
+          "interet": 0.0
+        },
+        "variables_utilisees": [
+          "algo",
+          "prog",
+          "interet"
+        ],
+        "statut": "ok",
+        "degre": 46.57,
+        "interpretation": "Adéquation moyenne",
+        "etiquette": "moyenne",
+        "regles_activees": [
+          {
+            "id": "R22",
+            "p": "eleve",
+            "s": "moyen",
+            "i": "faible",
+            "sortie": "moyenne",
+            "texte": "SI niveau en algorithmique est eleve ET niveau en programmation est moyen ET intérêt pour la spécialité est faible ALORS adéquation CYS est moyenne",
+            "force": 0.7
+          },
+          {
+            "id": "R13",
+            "p": "moyen",
+            "s": "moyen",
+            "i": "faible",
+            "sortie": "moyenne",
+            "texte": "SI niveau en algorithmique est moyen ET niveau en programmation est moyen ET intérêt pour la spécialité est faible ALORS adéquation CYS est moyenne",
+            "force": 0.3
+          },
+          {
+            "id": "R16",
+            "p": "moyen",
+            "s": "eleve",
+            "i": "faible",
+            "sortie": "moyenne",
+            "texte": "SI niveau en algorithmique est moyen ET niveau en programmation est eleve ET intérêt pour la spécialité est faible ALORS adéquation CYS est moyenne",
+            "force": 0.2
+          },
+          {
+            "id": "R25",
+            "p": "eleve",
+            "s": "eleve",
+            "i": "faible",
+            "sortie": "bonne",
+            "texte": "SI niveau en algorithmique est eleve ET niveau en programmation est eleve ET intérêt pour la spécialité est faible ALORS adéquation CYS est bonne",
+            "force": 0.2
+          }
+        ],
+        "fuzzification": {
+          "algo": {
+            "faible": 0.0,
+            "moyen": 0.3,
+            "eleve": 0.7
+          },
+          "prog": {
+            "faible": 0.0,
+            "moyen": 0.8,
+            "eleve": 0.2
+          },
+          "interet": {
+            "faible": 1.0,
+            "moyen": 0.0,
+            "eleve": 0.0
+          }
+        },
+        "rang": 3
+      }
+    ],
+    "meilleure_specialite": "IA",
+    "meilleures_specialites": [
+      "IA"
+    ]
+  },
+  {
+    "nom": "Profil test 2",
+    "notes": {
+      "algo": 15,
+      "prog": 17,
+      "maths": 11
+    },
+    "interets": [
+      "GL"
+    ],
+    "evaluations": [
+      {
+        "code": "IA",
+        "label": "Intelligence Artificielle",
+        "entrees": {
+          "algo": 15,
+          "maths": 11,
+          "interet": 0.0
+        },
+        "variables_utilisees": [
+          "algo",
+          "maths",
+          "interet"
+        ],
+        "statut": "ok",
+        "degre": 44.5,
+        "interpretation": "Adéquation moyenne",
+        "etiquette": "moyenne",
+        "regles_activees": [
+          {
+            "id": "R13",
+            "p": "moyen",
+            "s": "moyen",
+            "i": "faible",
+            "sortie": "moyenne",
+            "texte": "SI niveau en algorithmique est moyen ET niveau en mathématiques est moyen ET intérêt pour la spécialité est faible ALORS adéquation IA est moyenne",
+            "force": 0.5
+          },
+          {
+            "id": "R22",
+            "p": "eleve",
+            "s": "moyen",
+            "i": "faible",
+            "sortie": "moyenne",
+            "texte": "SI niveau en algorithmique est eleve ET niveau en mathématiques est moyen ET intérêt pour la spécialité est faible ALORS adéquation IA est moyenne",
+            "force": 0.5
+          },
+          {
+            "id": "R16",
+            "p": "moyen",
+            "s": "eleve",
+            "i": "faible",
+            "sortie": "moyenne",
+            "texte": "SI niveau en algorithmique est moyen ET niveau en mathématiques est eleve ET intérêt pour la spécialité est faible ALORS adéquation IA est moyenne",
+            "force": 0.1
+          },
+          {
+            "id": "R25",
+            "p": "eleve",
+            "s": "eleve",
+            "i": "faible",
+            "sortie": "bonne",
+            "texte": "SI niveau en algorithmique est eleve ET niveau en mathématiques est eleve ET intérêt pour la spécialité est faible ALORS adéquation IA est bonne",
+            "force": 0.1
+          }
+        ],
+        "fuzzification": {
+          "algo": {
+            "faible": 0.0,
+            "moyen": 0.5,
+            "eleve": 0.5
+          },
+          "maths": {
+            "faible": 0.0,
+            "moyen": 0.9,
+            "eleve": 0.1
+          },
+          "interet": {
+            "faible": 1.0,
+            "moyen": 0.0,
+            "eleve": 0.0
+          }
+        },
+        "rang": 3
+      },
+      {
+        "code": "GL",
+        "label": "Génie Logiciel",
+        "entrees": {
+          "prog": 17,
+          "algo": 15,
+          "interet": 1.0
+        },
+        "variables_utilisees": [
+          "prog",
+          "algo",
+          "interet"
+        ],
+        "statut": "ok",
+        "degre": 77.3,
+        "interpretation": "Bonne adéquation",
+        "etiquette": "bonne",
+        "regles_activees": [
+          {
+            "id": "R24",
+            "p": "eleve",
+            "s": "moyen",
+            "i": "eleve",
+            "sortie": "excellente",
+            "texte": "SI niveau en programmation est eleve ET niveau en algorithmique est moyen ET intérêt pour la spécialité est eleve ALORS adéquation GL est excellente",
+            "force": 0.5
+          },
+          {
+            "id": "R27",
+            "p": "eleve",
+            "s": "eleve",
+            "i": "eleve",
+            "sortie": "excellente",
+            "texte": "SI niveau en programmation est eleve ET niveau en algorithmique est eleve ET intérêt pour la spécialité est eleve ALORS adéquation GL est excellente",
+            "force": 0.5
+          },
+          {
+            "id": "R15",
+            "p": "moyen",
+            "s": "moyen",
+            "i": "eleve",
+            "sortie": "bonne",
+            "texte": "SI niveau en programmation est moyen ET niveau en algorithmique est moyen ET intérêt pour la spécialité est eleve ALORS adéquation GL est bonne",
+            "force": 0.3
+          },
+          {
+            "id": "R18",
+            "p": "moyen",
+            "s": "eleve",
+            "i": "eleve",
+            "sortie": "bonne",
+            "texte": "SI niveau en programmation est moyen ET niveau en algorithmique est eleve ET intérêt pour la spécialité est eleve ALORS adéquation GL est bonne",
+            "force": 0.3
+          }
+        ],
+        "fuzzification": {
+          "prog": {
+            "faible": 0.0,
+            "moyen": 0.3,
+            "eleve": 0.7
+          },
+          "algo": {
+            "faible": 0.0,
+            "moyen": 0.5,
+            "eleve": 0.5
+          },
+          "interet": {
+            "faible": 0.0,
+            "moyen": 0.0,
+            "eleve": 1.0
+          }
+        },
+        "rang": 1
+      },
+      {
+        "code": "CYS",
+        "label": "Cybersécurité",
+        "entrees": {
+          "algo": 15,
+          "prog": 17,
+          "interet": 0.0
+        },
+        "variables_utilisees": [
+          "algo",
+          "prog",
+          "interet"
+        ],
+        "statut": "ok",
+        "degre": 52.5,
+        "interpretation": "Bonne adéquation",
+        "etiquette": "moyenne",
+        "regles_activees": [
+          {
+            "id": "R16",
+            "p": "moyen",
+            "s": "eleve",
+            "i": "faible",
+            "sortie": "moyenne",
+            "texte": "SI niveau en algorithmique est moyen ET niveau en programmation est eleve ET intérêt pour la spécialité est faible ALORS adéquation CYS est moyenne",
+            "force": 0.5
+          },
+          {
+            "id": "R25",
+            "p": "eleve",
+            "s": "eleve",
+            "i": "faible",
+            "sortie": "bonne",
+            "texte": "SI niveau en algorithmique est eleve ET niveau en programmation est eleve ET intérêt pour la spécialité est faible ALORS adéquation CYS est bonne",
+            "force": 0.5
+          },
+          {
+            "id": "R13",
+            "p": "moyen",
+            "s": "moyen",
+            "i": "faible",
+            "sortie": "moyenne",
+            "texte": "SI niveau en algorithmique est moyen ET niveau en programmation est moyen ET intérêt pour la spécialité est faible ALORS adéquation CYS est moyenne",
+            "force": 0.3
+          },
+          {
+            "id": "R22",
+            "p": "eleve",
+            "s": "moyen",
+            "i": "faible",
+            "sortie": "moyenne",
+            "texte": "SI niveau en algorithmique est eleve ET niveau en programmation est moyen ET intérêt pour la spécialité est faible ALORS adéquation CYS est moyenne",
+            "force": 0.3
+          }
+        ],
+        "fuzzification": {
+          "algo": {
+            "faible": 0.0,
+            "moyen": 0.5,
+            "eleve": 0.5
+          },
+          "prog": {
+            "faible": 0.0,
+            "moyen": 0.3,
+            "eleve": 0.7
+          },
+          "interet": {
+            "faible": 1.0,
+            "moyen": 0.0,
+            "eleve": 0.0
+          }
+        },
+        "rang": 2
+      }
+    ],
+    "meilleure_specialite": "GL",
+    "meilleures_specialites": [
+      "GL"
+    ]
+  },
+  {
+    "nom": "Profil test 3",
+    "notes": {
+      "algo": 10,
+      "prog": 15,
+      "maths": 12
+    },
+    "interets": [
+      "CYS"
+    ],
+    "evaluations": [
+      {
+        "code": "IA",
+        "label": "Intelligence Artificielle",
+        "entrees": {
+          "algo": 10,
+          "maths": 12,
+          "interet": 0.0
+        },
+        "variables_utilisees": [
+          "algo",
+          "maths",
+          "interet"
+        ],
+        "statut": "ok",
+        "degre": 40.0,
+        "interpretation": "Adéquation moyenne",
+        "etiquette": "moyenne",
+        "regles_activees": [
+          {
+            "id": "R13",
+            "p": "moyen",
+            "s": "moyen",
+            "i": "faible",
+            "sortie": "moyenne",
+            "texte": "SI niveau en algorithmique est moyen ET niveau en mathématiques est moyen ET intérêt pour la spécialité est faible ALORS adéquation IA est moyenne",
+            "force": 0.8
+          },
+          {
+            "id": "R16",
+            "p": "moyen",
+            "s": "eleve",
+            "i": "faible",
+            "sortie": "moyenne",
+            "texte": "SI niveau en algorithmique est moyen ET niveau en mathématiques est eleve ET intérêt pour la spécialité est faible ALORS adéquation IA est moyenne",
+            "force": 0.2
+          }
+        ],
+        "fuzzification": {
+          "algo": {
+            "faible": 0.0,
+            "moyen": 1.0,
+            "eleve": 0.0
+          },
+          "maths": {
+            "faible": 0.0,
+            "moyen": 0.8,
+            "eleve": 0.2
+          },
+          "interet": {
+            "faible": 1.0,
+            "moyen": 0.0,
+            "eleve": 0.0
+          }
+        },
+        "rang": 2
+      },
+      {
+        "code": "GL",
+        "label": "Génie Logiciel",
+        "entrees": {
+          "prog": 15,
+          "algo": 10,
+          "interet": 0.0
+        },
+        "variables_utilisees": [
+          "prog",
+          "algo",
+          "interet"
+        ],
+        "statut": "ok",
+        "degre": 40.0,
+        "interpretation": "Adéquation moyenne",
+        "etiquette": "moyenne",
+        "regles_activees": [
+          {
+            "id": "R13",
+            "p": "moyen",
+            "s": "moyen",
+            "i": "faible",
+            "sortie": "moyenne",
+            "texte": "SI niveau en programmation est moyen ET niveau en algorithmique est moyen ET intérêt pour la spécialité est faible ALORS adéquation GL est moyenne",
+            "force": 0.5
+          },
+          {
+            "id": "R22",
+            "p": "eleve",
+            "s": "moyen",
+            "i": "faible",
+            "sortie": "moyenne",
+            "texte": "SI niveau en programmation est eleve ET niveau en algorithmique est moyen ET intérêt pour la spécialité est faible ALORS adéquation GL est moyenne",
+            "force": 0.5
+          }
+        ],
+        "fuzzification": {
+          "prog": {
+            "faible": 0.0,
+            "moyen": 0.5,
+            "eleve": 0.5
+          },
+          "algo": {
+            "faible": 0.0,
+            "moyen": 1.0,
+            "eleve": 0.0
+          },
+          "interet": {
+            "faible": 1.0,
+            "moyen": 0.0,
+            "eleve": 0.0
+          }
+        },
+        "rang": 3
+      },
+      {
+        "code": "CYS",
+        "label": "Cybersécurité",
+        "entrees": {
+          "algo": 10,
+          "prog": 15,
+          "interet": 1.0
+        },
+        "variables_utilisees": [
+          "algo",
+          "prog",
+          "interet"
+        ],
+        "statut": "ok",
+        "degre": 65.0,
+        "interpretation": "Bonne adéquation",
+        "etiquette": "bonne",
+        "regles_activees": [
+          {
+            "id": "R15",
+            "p": "moyen",
+            "s": "moyen",
+            "i": "eleve",
+            "sortie": "bonne",
+            "texte": "SI niveau en algorithmique est moyen ET niveau en programmation est moyen ET intérêt pour la spécialité est eleve ALORS adéquation CYS est bonne",
+            "force": 0.5
+          },
+          {
+            "id": "R18",
+            "p": "moyen",
+            "s": "eleve",
+            "i": "eleve",
+            "sortie": "bonne",
+            "texte": "SI niveau en algorithmique est moyen ET niveau en programmation est eleve ET intérêt pour la spécialité est eleve ALORS adéquation CYS est bonne",
+            "force": 0.5
+          }
+        ],
+        "fuzzification": {
+          "algo": {
+            "faible": 0.0,
+            "moyen": 1.0,
+            "eleve": 0.0
+          },
+          "prog": {
+            "faible": 0.0,
+            "moyen": 0.5,
+            "eleve": 0.5
+          },
+          "interet": {
+            "faible": 0.0,
+            "moyen": 0.0,
+            "eleve": 1.0
+          }
+        },
+        "rang": 1
+      }
+    ],
+    "meilleure_specialite": "CYS",
+    "meilleures_specialites": [
+      "CYS"
+    ]
+  },
+  {
+    "nom": "Profil test 4",
+    "notes": {
+      "algo": 8,
+      "prog": 9,
+      "maths": 10
+    },
+    "interets": [],
+    "evaluations": [
+      {
+        "code": "IA",
+        "label": "Intelligence Artificielle",
+        "entrees": {
+          "algo": 8,
+          "maths": 10,
+          "interet": 0.0
+        },
+        "variables_utilisees": [
+          "algo",
+          "maths",
+          "interet"
+        ],
+        "statut": "ok",
+        "degre": 34.53,
+        "interpretation": "Adéquation moyenne",
+        "etiquette": "moyenne",
+        "regles_activees": [
+          {
+            "id": "R13",
+            "p": "moyen",
+            "s": "moyen",
+            "i": "faible",
+            "sortie": "moyenne",
+            "texte": "SI niveau en algorithmique est moyen ET niveau en mathématiques est moyen ET intérêt pour la spécialité est faible ALORS adéquation IA est moyenne",
+            "force": 0.8
+          },
+          {
+            "id": "R4",
+            "p": "faible",
+            "s": "moyen",
+            "i": "faible",
+            "sortie": "faible",
+            "texte": "SI niveau en algorithmique est faible ET niveau en mathématiques est moyen ET intérêt pour la spécialité est faible ALORS adéquation IA est faible",
+            "force": 0.2
+          }
+        ],
+        "fuzzification": {
+          "algo": {
+            "faible": 0.2,
+            "moyen": 0.8,
+            "eleve": 0.0
+          },
+          "maths": {
+            "faible": 0.0,
+            "moyen": 1.0,
+            "eleve": 0.0
+          },
+          "interet": {
+            "faible": 1.0,
+            "moyen": 0.0,
+            "eleve": 0.0
+          }
+        },
+        "rang": 1
+      },
+      {
+        "code": "GL",
+        "label": "Génie Logiciel",
+        "entrees": {
+          "prog": 9,
+          "algo": 8,
+          "interet": 0.0
+        },
+        "variables_utilisees": [
+          "prog",
+          "algo",
+          "interet"
+        ],
+        "statut": "ok",
+        "degre": 34.53,
+        "interpretation": "Adéquation moyenne",
+        "etiquette": "moyenne",
+        "regles_activees": [
+          {
+            "id": "R13",
+            "p": "moyen",
+            "s": "moyen",
+            "i": "faible",
+            "sortie": "moyenne",
+            "texte": "SI niveau en programmation est moyen ET niveau en algorithmique est moyen ET intérêt pour la spécialité est faible ALORS adéquation GL est moyenne",
+            "force": 0.8
+          },
+          {
+            "id": "R10",
+            "p": "moyen",
+            "s": "faible",
+            "i": "faible",
+            "sortie": "faible",
+            "texte": "SI niveau en programmation est moyen ET niveau en algorithmique est faible ET intérêt pour la spécialité est faible ALORS adéquation GL est faible",
+            "force": 0.2
+          },
+          {
+            "id": "R1",
+            "p": "faible",
+            "s": "faible",
+            "i": "faible",
+            "sortie": "faible",
+            "texte": "SI niveau en programmation est faible ET niveau en algorithmique est faible ET intérêt pour la spécialité est faible ALORS adéquation GL est faible",
+            "force": 0.1
+          },
+          {
+            "id": "R4",
+            "p": "faible",
+            "s": "moyen",
+            "i": "faible",
+            "sortie": "faible",
+            "texte": "SI niveau en programmation est faible ET niveau en algorithmique est moyen ET intérêt pour la spécialité est faible ALORS adéquation GL est faible",
+            "force": 0.1
+          }
+        ],
+        "fuzzification": {
+          "prog": {
+            "faible": 0.1,
+            "moyen": 0.9,
+            "eleve": 0.0
+          },
+          "algo": {
+            "faible": 0.2,
+            "moyen": 0.8,
+            "eleve": 0.0
+          },
+          "interet": {
+            "faible": 1.0,
+            "moyen": 0.0,
+            "eleve": 0.0
+          }
+        },
+        "rang": 2
+      },
+      {
+        "code": "CYS",
+        "label": "Cybersécurité",
+        "entrees": {
+          "algo": 8,
+          "prog": 9,
+          "interet": 0.0
+        },
+        "variables_utilisees": [
+          "algo",
+          "prog",
+          "interet"
+        ],
+        "statut": "ok",
+        "degre": 34.53,
+        "interpretation": "Adéquation moyenne",
+        "etiquette": "moyenne",
+        "regles_activees": [
+          {
+            "id": "R13",
+            "p": "moyen",
+            "s": "moyen",
+            "i": "faible",
+            "sortie": "moyenne",
+            "texte": "SI niveau en algorithmique est moyen ET niveau en programmation est moyen ET intérêt pour la spécialité est faible ALORS adéquation CYS est moyenne",
+            "force": 0.8
+          },
+          {
+            "id": "R4",
+            "p": "faible",
+            "s": "moyen",
+            "i": "faible",
+            "sortie": "faible",
+            "texte": "SI niveau en algorithmique est faible ET niveau en programmation est moyen ET intérêt pour la spécialité est faible ALORS adéquation CYS est faible",
+            "force": 0.2
+          },
+          {
+            "id": "R1",
+            "p": "faible",
+            "s": "faible",
+            "i": "faible",
+            "sortie": "faible",
+            "texte": "SI niveau en algorithmique est faible ET niveau en programmation est faible ET intérêt pour la spécialité est faible ALORS adéquation CYS est faible",
+            "force": 0.1
+          },
+          {
+            "id": "R10",
+            "p": "moyen",
+            "s": "faible",
+            "i": "faible",
+            "sortie": "faible",
+            "texte": "SI niveau en algorithmique est moyen ET niveau en programmation est faible ET intérêt pour la spécialité est faible ALORS adéquation CYS est faible",
+            "force": 0.1
+          }
+        ],
+        "fuzzification": {
+          "algo": {
+            "faible": 0.2,
+            "moyen": 0.8,
+            "eleve": 0.0
+          },
+          "prog": {
+            "faible": 0.1,
+            "moyen": 0.9,
+            "eleve": 0.0
+          },
+          "interet": {
+            "faible": 1.0,
+            "moyen": 0.0,
+            "eleve": 0.0
+          }
+        },
+        "rang": 3
+      }
+    ],
+    "meilleure_specialite": "IA",
+    "meilleures_specialites": [
+      "IA",
+      "GL",
+      "CYS"
+    ]
+  },
+  {
+    "nom": "Profil test 5",
+    "notes": {
+      "algo": 16,
+      "prog": 16,
+      "maths": 16
+    },
+    "interets": [
+      "CYS",
+      "GL",
+      "IA"
+    ],
+    "evaluations": [
+      {
+        "code": "IA",
+        "label": "Intelligence Artificielle",
+        "entrees": {
+          "algo": 16,
+          "maths": 16,
+          "interet": 1.0
+        },
+        "variables_utilisees": [
+          "algo",
+          "maths",
+          "interet"
+        ],
+        "statut": "ok",
+        "degre": 76.87,
+        "interpretation": "Bonne adéquation",
+        "etiquette": "bonne",
+        "regles_activees": [
+          {
+            "id": "R27",
+            "p": "eleve",
+            "s": "eleve",
+            "i": "eleve",
+            "sortie": "excellente",
+            "texte": "SI niveau en algorithmique est eleve ET niveau en mathématiques est eleve ET intérêt pour la spécialité est eleve ALORS adéquation IA est excellente",
+            "force": 0.6
+          },
+          {
+            "id": "R15",
+            "p": "moyen",
+            "s": "moyen",
+            "i": "eleve",
+            "sortie": "bonne",
+            "texte": "SI niveau en algorithmique est moyen ET niveau en mathématiques est moyen ET intérêt pour la spécialité est eleve ALORS adéquation IA est bonne",
+            "force": 0.4
+          },
+          {
+            "id": "R18",
+            "p": "moyen",
+            "s": "eleve",
+            "i": "eleve",
+            "sortie": "bonne",
+            "texte": "SI niveau en algorithmique est moyen ET niveau en mathématiques est eleve ET intérêt pour la spécialité est eleve ALORS adéquation IA est bonne",
+            "force": 0.4
+          },
+          {
+            "id": "R24",
+            "p": "eleve",
+            "s": "moyen",
+            "i": "eleve",
+            "sortie": "excellente",
+            "texte": "SI niveau en algorithmique est eleve ET niveau en mathématiques est moyen ET intérêt pour la spécialité est eleve ALORS adéquation IA est excellente",
+            "force": 0.4
+          }
+        ],
+        "fuzzification": {
+          "algo": {
+            "faible": 0.0,
+            "moyen": 0.4,
+            "eleve": 0.6
+          },
+          "maths": {
+            "faible": 0.0,
+            "moyen": 0.4,
+            "eleve": 0.6
+          },
+          "interet": {
+            "faible": 0.0,
+            "moyen": 0.0,
+            "eleve": 1.0
+          }
+        },
+        "rang": 1
+      },
+      {
+        "code": "GL",
+        "label": "Génie Logiciel",
+        "entrees": {
+          "prog": 16,
+          "algo": 16,
+          "interet": 1.0
+        },
+        "variables_utilisees": [
+          "prog",
+          "algo",
+          "interet"
+        ],
+        "statut": "ok",
+        "degre": 76.87,
+        "interpretation": "Bonne adéquation",
+        "etiquette": "bonne",
+        "regles_activees": [
+          {
+            "id": "R27",
+            "p": "eleve",
+            "s": "eleve",
+            "i": "eleve",
+            "sortie": "excellente",
+            "texte": "SI niveau en programmation est eleve ET niveau en algorithmique est eleve ET intérêt pour la spécialité est eleve ALORS adéquation GL est excellente",
+            "force": 0.6
+          },
+          {
+            "id": "R15",
+            "p": "moyen",
+            "s": "moyen",
+            "i": "eleve",
+            "sortie": "bonne",
+            "texte": "SI niveau en programmation est moyen ET niveau en algorithmique est moyen ET intérêt pour la spécialité est eleve ALORS adéquation GL est bonne",
+            "force": 0.4
+          },
+          {
+            "id": "R18",
+            "p": "moyen",
+            "s": "eleve",
+            "i": "eleve",
+            "sortie": "bonne",
+            "texte": "SI niveau en programmation est moyen ET niveau en algorithmique est eleve ET intérêt pour la spécialité est eleve ALORS adéquation GL est bonne",
+            "force": 0.4
+          },
+          {
+            "id": "R24",
+            "p": "eleve",
+            "s": "moyen",
+            "i": "eleve",
+            "sortie": "excellente",
+            "texte": "SI niveau en programmation est eleve ET niveau en algorithmique est moyen ET intérêt pour la spécialité est eleve ALORS adéquation GL est excellente",
+            "force": 0.4
+          }
+        ],
+        "fuzzification": {
+          "prog": {
+            "faible": 0.0,
+            "moyen": 0.4,
+            "eleve": 0.6
+          },
+          "algo": {
+            "faible": 0.0,
+            "moyen": 0.4,
+            "eleve": 0.6
+          },
+          "interet": {
+            "faible": 0.0,
+            "moyen": 0.0,
+            "eleve": 1.0
+          }
+        },
+        "rang": 2
+      },
+      {
+        "code": "CYS",
+        "label": "Cybersécurité",
+        "entrees": {
+          "algo": 16,
+          "prog": 16,
+          "interet": 1.0
+        },
+        "variables_utilisees": [
+          "algo",
+          "prog",
+          "interet"
+        ],
+        "statut": "ok",
+        "degre": 76.87,
+        "interpretation": "Bonne adéquation",
+        "etiquette": "bonne",
+        "regles_activees": [
+          {
+            "id": "R27",
+            "p": "eleve",
+            "s": "eleve",
+            "i": "eleve",
+            "sortie": "excellente",
+            "texte": "SI niveau en algorithmique est eleve ET niveau en programmation est eleve ET intérêt pour la spécialité est eleve ALORS adéquation CYS est excellente",
+            "force": 0.6
+          },
+          {
+            "id": "R15",
+            "p": "moyen",
+            "s": "moyen",
+            "i": "eleve",
+            "sortie": "bonne",
+            "texte": "SI niveau en algorithmique est moyen ET niveau en programmation est moyen ET intérêt pour la spécialité est eleve ALORS adéquation CYS est bonne",
+            "force": 0.4
+          },
+          {
+            "id": "R18",
+            "p": "moyen",
+            "s": "eleve",
+            "i": "eleve",
+            "sortie": "bonne",
+            "texte": "SI niveau en algorithmique est moyen ET niveau en programmation est eleve ET intérêt pour la spécialité est eleve ALORS adéquation CYS est bonne",
+            "force": 0.4
+          },
+          {
+            "id": "R24",
+            "p": "eleve",
+            "s": "moyen",
+            "i": "eleve",
+            "sortie": "excellente",
+            "texte": "SI niveau en algorithmique est eleve ET niveau en programmation est moyen ET intérêt pour la spécialité est eleve ALORS adéquation CYS est excellente",
+            "force": 0.4
+          }
+        ],
+        "fuzzification": {
+          "algo": {
+            "faible": 0.0,
+            "moyen": 0.4,
+            "eleve": 0.6
+          },
+          "prog": {
+            "faible": 0.0,
+            "moyen": 0.4,
+            "eleve": 0.6
+          },
+          "interet": {
+            "faible": 0.0,
+            "moyen": 0.0,
+            "eleve": 1.0
+          }
+        },
+        "rang": 3
+      }
+    ],
+    "meilleure_specialite": "IA",
+    "meilleures_specialites": [
+      "IA",
+      "GL",
+      "CYS"
+    ]
+  },
+  {
+    "nom": "Profil test 6",
+    "notes": {
+      "algo": 18,
+      "prog": 18,
+      "maths": 18
+    },
+    "interets": [],
+    "evaluations": [
+      {
+        "code": "IA",
+        "label": "Intelligence Artificielle",
+        "entrees": {
+          "algo": 18,
+          "maths": 18,
+          "interet": 0.0
+        },
+        "variables_utilisees": [
+          "algo",
+          "maths",
+          "interet"
+        ],
+        "statut": "ok",
+        "degre": 58.7,
+        "interpretation": "Bonne adéquation",
+        "etiquette": "bonne",
+        "regles_activees": [
+          {
+            "id": "R25",
+            "p": "eleve",
+            "s": "eleve",
+            "i": "faible",
+            "sortie": "bonne",
+            "texte": "SI niveau en algorithmique est eleve ET niveau en mathématiques est eleve ET intérêt pour la spécialité est faible ALORS adéquation IA est bonne",
+            "force": 0.8
+          },
+          {
+            "id": "R13",
+            "p": "moyen",
+            "s": "moyen",
+            "i": "faible",
+            "sortie": "moyenne",
+            "texte": "SI niveau en algorithmique est moyen ET niveau en mathématiques est moyen ET intérêt pour la spécialité est faible ALORS adéquation IA est moyenne",
+            "force": 0.2
+          },
+          {
+            "id": "R16",
+            "p": "moyen",
+            "s": "eleve",
+            "i": "faible",
+            "sortie": "moyenne",
+            "texte": "SI niveau en algorithmique est moyen ET niveau en mathématiques est eleve ET intérêt pour la spécialité est faible ALORS adéquation IA est moyenne",
+            "force": 0.2
+          },
+          {
+            "id": "R22",
+            "p": "eleve",
+            "s": "moyen",
+            "i": "faible",
+            "sortie": "moyenne",
+            "texte": "SI niveau en algorithmique est eleve ET niveau en mathématiques est moyen ET intérêt pour la spécialité est faible ALORS adéquation IA est moyenne",
+            "force": 0.2
+          }
+        ],
+        "fuzzification": {
+          "algo": {
+            "faible": 0.0,
+            "moyen": 0.2,
+            "eleve": 0.8
+          },
+          "maths": {
+            "faible": 0.0,
+            "moyen": 0.2,
+            "eleve": 0.8
+          },
+          "interet": {
+            "faible": 1.0,
+            "moyen": 0.0,
+            "eleve": 0.0
+          }
+        },
+        "rang": 1
+      },
+      {
+        "code": "GL",
+        "label": "Génie Logiciel",
+        "entrees": {
+          "prog": 18,
+          "algo": 18,
+          "interet": 0.0
+        },
+        "variables_utilisees": [
+          "prog",
+          "algo",
+          "interet"
+        ],
+        "statut": "ok",
+        "degre": 58.7,
+        "interpretation": "Bonne adéquation",
+        "etiquette": "bonne",
+        "regles_activees": [
+          {
+            "id": "R25",
+            "p": "eleve",
+            "s": "eleve",
+            "i": "faible",
+            "sortie": "bonne",
+            "texte": "SI niveau en programmation est eleve ET niveau en algorithmique est eleve ET intérêt pour la spécialité est faible ALORS adéquation GL est bonne",
+            "force": 0.8
+          },
+          {
+            "id": "R13",
+            "p": "moyen",
+            "s": "moyen",
+            "i": "faible",
+            "sortie": "moyenne",
+            "texte": "SI niveau en programmation est moyen ET niveau en algorithmique est moyen ET intérêt pour la spécialité est faible ALORS adéquation GL est moyenne",
+            "force": 0.2
+          },
+          {
+            "id": "R16",
+            "p": "moyen",
+            "s": "eleve",
+            "i": "faible",
+            "sortie": "moyenne",
+            "texte": "SI niveau en programmation est moyen ET niveau en algorithmique est eleve ET intérêt pour la spécialité est faible ALORS adéquation GL est moyenne",
+            "force": 0.2
+          },
+          {
+            "id": "R22",
+            "p": "eleve",
+            "s": "moyen",
+            "i": "faible",
+            "sortie": "moyenne",
+            "texte": "SI niveau en programmation est eleve ET niveau en algorithmique est moyen ET intérêt pour la spécialité est faible ALORS adéquation GL est moyenne",
+            "force": 0.2
+          }
+        ],
+        "fuzzification": {
+          "prog": {
+            "faible": 0.0,
+            "moyen": 0.2,
+            "eleve": 0.8
+          },
+          "algo": {
+            "faible": 0.0,
+            "moyen": 0.2,
+            "eleve": 0.8
+          },
+          "interet": {
+            "faible": 1.0,
+            "moyen": 0.0,
+            "eleve": 0.0
+          }
+        },
+        "rang": 2
+      },
+      {
+        "code": "CYS",
+        "label": "Cybersécurité",
+        "entrees": {
+          "algo": 18,
+          "prog": 18,
+          "interet": 0.0
+        },
+        "variables_utilisees": [
+          "algo",
+          "prog",
+          "interet"
+        ],
+        "statut": "ok",
+        "degre": 58.7,
+        "interpretation": "Bonne adéquation",
+        "etiquette": "bonne",
+        "regles_activees": [
+          {
+            "id": "R25",
+            "p": "eleve",
+            "s": "eleve",
+            "i": "faible",
+            "sortie": "bonne",
+            "texte": "SI niveau en algorithmique est eleve ET niveau en programmation est eleve ET intérêt pour la spécialité est faible ALORS adéquation CYS est bonne",
+            "force": 0.8
+          },
+          {
+            "id": "R13",
+            "p": "moyen",
+            "s": "moyen",
+            "i": "faible",
+            "sortie": "moyenne",
+            "texte": "SI niveau en algorithmique est moyen ET niveau en programmation est moyen ET intérêt pour la spécialité est faible ALORS adéquation CYS est moyenne",
+            "force": 0.2
+          },
+          {
+            "id": "R16",
+            "p": "moyen",
+            "s": "eleve",
+            "i": "faible",
+            "sortie": "moyenne",
+            "texte": "SI niveau en algorithmique est moyen ET niveau en programmation est eleve ET intérêt pour la spécialité est faible ALORS adéquation CYS est moyenne",
+            "force": 0.2
+          },
+          {
+            "id": "R22",
+            "p": "eleve",
+            "s": "moyen",
+            "i": "faible",
+            "sortie": "moyenne",
+            "texte": "SI niveau en algorithmique est eleve ET niveau en programmation est moyen ET intérêt pour la spécialité est faible ALORS adéquation CYS est moyenne",
+            "force": 0.2
+          }
+        ],
+        "fuzzification": {
+          "algo": {
+            "faible": 0.0,
+            "moyen": 0.2,
+            "eleve": 0.8
+          },
+          "prog": {
+            "faible": 0.0,
+            "moyen": 0.2,
+            "eleve": 0.8
+          },
+          "interet": {
+            "faible": 1.0,
+            "moyen": 0.0,
+            "eleve": 0.0
+          }
+        },
+        "rang": 3
+      }
+    ],
+    "meilleure_specialite": "IA",
+    "meilleures_specialites": [
+      "IA",
+      "GL",
+      "CYS"
+    ]
+  },
+  {
+    "nom": "Profil test 7",
+    "notes": {
+      "algo": 14,
+      "prog": 8,
+      "maths": 15
+    },
+    "interets": [
+      "IA"
+    ],
+    "evaluations": [
+      {
+        "code": "IA",
+        "label": "Intelligence Artificielle",
+        "entrees": {
+          "algo": 14,
+          "maths": 15,
+          "interet": 1.0
+        },
+        "variables_utilisees": [
+          "algo",
+          "maths",
+          "interet"
+        ],
+        "statut": "ok",
+        "degre": 73.58,
+        "interpretation": "Bonne adéquation",
+        "etiquette": "bonne",
+        "regles_activees": [
+          {
+            "id": "R15",
+            "p": "moyen",
+            "s": "moyen",
+            "i": "eleve",
+            "sortie": "bonne",
+            "texte": "SI niveau en algorithmique est moyen ET niveau en mathématiques est moyen ET intérêt pour la spécialité est eleve ALORS adéquation IA est bonne",
+            "force": 0.5
+          },
+          {
+            "id": "R18",
+            "p": "moyen",
+            "s": "eleve",
+            "i": "eleve",
+            "sortie": "bonne",
+            "texte": "SI niveau en algorithmique est moyen ET niveau en mathématiques est eleve ET intérêt pour la spécialité est eleve ALORS adéquation IA est bonne",
+            "force": 0.5
+          },
+          {
+            "id": "R24",
+            "p": "eleve",
+            "s": "moyen",
+            "i": "eleve",
+            "sortie": "excellente",
+            "texte": "SI niveau en algorithmique est eleve ET niveau en mathématiques est moyen ET intérêt pour la spécialité est eleve ALORS adéquation IA est excellente",
+            "force": 0.4
+          },
+          {
+            "id": "R27",
+            "p": "eleve",
+            "s": "eleve",
+            "i": "eleve",
+            "sortie": "excellente",
+            "texte": "SI niveau en algorithmique est eleve ET niveau en mathématiques est eleve ET intérêt pour la spécialité est eleve ALORS adéquation IA est excellente",
+            "force": 0.4
+          }
+        ],
+        "fuzzification": {
+          "algo": {
+            "faible": 0.0,
+            "moyen": 0.6,
+            "eleve": 0.4
+          },
+          "maths": {
+            "faible": 0.0,
+            "moyen": 0.5,
+            "eleve": 0.5
+          },
+          "interet": {
+            "faible": 0.0,
+            "moyen": 0.0,
+            "eleve": 1.0
+          }
+        },
+        "rang": 1
+      },
+      {
+        "code": "GL",
+        "label": "Génie Logiciel",
+        "entrees": {
+          "prog": 8,
+          "algo": 14,
+          "interet": 0.0
+        },
+        "variables_utilisees": [
+          "prog",
+          "algo",
+          "interet"
+        ],
+        "statut": "ok",
+        "degre": 33.91,
+        "interpretation": "Adéquation moyenne",
+        "etiquette": "moyenne",
+        "regles_activees": [
+          {
+            "id": "R13",
+            "p": "moyen",
+            "s": "moyen",
+            "i": "faible",
+            "sortie": "moyenne",
+            "texte": "SI niveau en programmation est moyen ET niveau en algorithmique est moyen ET intérêt pour la spécialité est faible ALORS adéquation GL est moyenne",
+            "force": 0.6
+          },
+          {
+            "id": "R16",
+            "p": "moyen",
+            "s": "eleve",
+            "i": "faible",
+            "sortie": "moyenne",
+            "texte": "SI niveau en programmation est moyen ET niveau en algorithmique est eleve ET intérêt pour la spécialité est faible ALORS adéquation GL est moyenne",
+            "force": 0.4
+          },
+          {
+            "id": "R4",
+            "p": "faible",
+            "s": "moyen",
+            "i": "faible",
+            "sortie": "faible",
+            "texte": "SI niveau en programmation est faible ET niveau en algorithmique est moyen ET intérêt pour la spécialité est faible ALORS adéquation GL est faible",
+            "force": 0.2
+          },
+          {
+            "id": "R7",
+            "p": "faible",
+            "s": "eleve",
+            "i": "faible",
+            "sortie": "moyenne",
+            "texte": "SI niveau en programmation est faible ET niveau en algorithmique est eleve ET intérêt pour la spécialité est faible ALORS adéquation GL est moyenne",
+            "force": 0.2
+          }
+        ],
+        "fuzzification": {
+          "prog": {
+            "faible": 0.2,
+            "moyen": 0.8,
+            "eleve": 0.0
+          },
+          "algo": {
+            "faible": 0.0,
+            "moyen": 0.6,
+            "eleve": 0.4
+          },
+          "interet": {
+            "faible": 1.0,
+            "moyen": 0.0,
+            "eleve": 0.0
+          }
+        },
+        "rang": 2
+      },
+      {
+        "code": "CYS",
+        "label": "Cybersécurité",
+        "entrees": {
+          "algo": 14,
+          "prog": 8,
+          "interet": 0.0
+        },
+        "variables_utilisees": [
+          "algo",
+          "prog",
+          "interet"
+        ],
+        "statut": "ok",
+        "degre": 33.91,
+        "interpretation": "Adéquation moyenne",
+        "etiquette": "moyenne",
+        "regles_activees": [
+          {
+            "id": "R13",
+            "p": "moyen",
+            "s": "moyen",
+            "i": "faible",
+            "sortie": "moyenne",
+            "texte": "SI niveau en algorithmique est moyen ET niveau en programmation est moyen ET intérêt pour la spécialité est faible ALORS adéquation CYS est moyenne",
+            "force": 0.6
+          },
+          {
+            "id": "R22",
+            "p": "eleve",
+            "s": "moyen",
+            "i": "faible",
+            "sortie": "moyenne",
+            "texte": "SI niveau en algorithmique est eleve ET niveau en programmation est moyen ET intérêt pour la spécialité est faible ALORS adéquation CYS est moyenne",
+            "force": 0.4
+          },
+          {
+            "id": "R10",
+            "p": "moyen",
+            "s": "faible",
+            "i": "faible",
+            "sortie": "faible",
+            "texte": "SI niveau en algorithmique est moyen ET niveau en programmation est faible ET intérêt pour la spécialité est faible ALORS adéquation CYS est faible",
+            "force": 0.2
+          },
+          {
+            "id": "R19",
+            "p": "eleve",
+            "s": "faible",
+            "i": "faible",
+            "sortie": "moyenne",
+            "texte": "SI niveau en algorithmique est eleve ET niveau en programmation est faible ET intérêt pour la spécialité est faible ALORS adéquation CYS est moyenne",
+            "force": 0.2
+          }
+        ],
+        "fuzzification": {
+          "algo": {
+            "faible": 0.0,
+            "moyen": 0.6,
+            "eleve": 0.4
+          },
+          "prog": {
+            "faible": 0.2,
+            "moyen": 0.8,
+            "eleve": 0.0
+          },
+          "interet": {
+            "faible": 1.0,
+            "moyen": 0.0,
+            "eleve": 0.0
+          }
+        },
+        "rang": 3
+      }
+    ],
+    "meilleure_specialite": "IA",
+    "meilleures_specialites": [
+      "IA"
+    ]
+  },
+  {
+    "nom": "Profil test 8",
+    "notes": {
+      "algo": 9,
+      "prog": 16,
+      "maths": 15
+    },
+    "interets": [
+      "CYS",
+      "GL"
+    ],
+    "evaluations": [
+      {
+        "code": "IA",
+        "label": "Intelligence Artificielle",
+        "entrees": {
+          "algo": 9,
+          "maths": 15,
+          "interet": 0.0
+        },
+        "variables_utilisees": [
+          "algo",
+          "maths",
+          "interet"
+        ],
+        "statut": "ok",
+        "degre": 36.32,
+        "interpretation": "Adéquation moyenne",
+        "etiquette": "moyenne",
+        "regles_activees": [
+          {
+            "id": "R13",
+            "p": "moyen",
+            "s": "moyen",
+            "i": "faible",
+            "sortie": "moyenne",
+            "texte": "SI niveau en algorithmique est moyen ET niveau en mathématiques est moyen ET intérêt pour la spécialité est faible ALORS adéquation IA est moyenne",
+            "force": 0.5
+          },
+          {
+            "id": "R16",
+            "p": "moyen",
+            "s": "eleve",
+            "i": "faible",
+            "sortie": "moyenne",
+            "texte": "SI niveau en algorithmique est moyen ET niveau en mathématiques est eleve ET intérêt pour la spécialité est faible ALORS adéquation IA est moyenne",
+            "force": 0.5
+          },
+          {
+            "id": "R4",
+            "p": "faible",
+            "s": "moyen",
+            "i": "faible",
+            "sortie": "faible",
+            "texte": "SI niveau en algorithmique est faible ET niveau en mathématiques est moyen ET intérêt pour la spécialité est faible ALORS adéquation IA est faible",
+            "force": 0.1
+          },
+          {
+            "id": "R7",
+            "p": "faible",
+            "s": "eleve",
+            "i": "faible",
+            "sortie": "moyenne",
+            "texte": "SI niveau en algorithmique est faible ET niveau en mathématiques est eleve ET intérêt pour la spécialité est faible ALORS adéquation IA est moyenne",
+            "force": 0.1
+          }
+        ],
+        "fuzzification": {
+          "algo": {
+            "faible": 0.1,
+            "moyen": 0.9,
+            "eleve": 0.0
+          },
+          "maths": {
+            "faible": 0.0,
+            "moyen": 0.5,
+            "eleve": 0.5
+          },
+          "interet": {
+            "faible": 1.0,
+            "moyen": 0.0,
+            "eleve": 0.0
+          }
+        },
+        "rang": 3
+      },
+      {
+        "code": "GL",
+        "label": "Génie Logiciel",
+        "entrees": {
+          "prog": 16,
+          "algo": 9,
+          "interet": 1.0
+        },
+        "variables_utilisees": [
+          "prog",
+          "algo",
+          "interet"
+        ],
+        "statut": "ok",
+        "degre": 72.67,
+        "interpretation": "Bonne adéquation",
+        "etiquette": "bonne",
+        "regles_activees": [
+          {
+            "id": "R24",
+            "p": "eleve",
+            "s": "moyen",
+            "i": "eleve",
+            "sortie": "excellente",
+            "texte": "SI niveau en programmation est eleve ET niveau en algorithmique est moyen ET intérêt pour la spécialité est eleve ALORS adéquation GL est excellente",
+            "force": 0.6
+          },
+          {
+            "id": "R15",
+            "p": "moyen",
+            "s": "moyen",
+            "i": "eleve",
+            "sortie": "bonne",
+            "texte": "SI niveau en programmation est moyen ET niveau en algorithmique est moyen ET intérêt pour la spécialité est eleve ALORS adéquation GL est bonne",
+            "force": 0.4
+          },
+          {
+            "id": "R12",
+            "p": "moyen",
+            "s": "faible",
+            "i": "eleve",
+            "sortie": "moyenne",
+            "texte": "SI niveau en programmation est moyen ET niveau en algorithmique est faible ET intérêt pour la spécialité est eleve ALORS adéquation GL est moyenne",
+            "force": 0.1
+          },
+          {
+            "id": "R21",
+            "p": "eleve",
+            "s": "faible",
+            "i": "eleve",
+            "sortie": "bonne",
+            "texte": "SI niveau en programmation est eleve ET niveau en algorithmique est faible ET intérêt pour la spécialité est eleve ALORS adéquation GL est bonne",
+            "force": 0.1
+          }
+        ],
+        "fuzzification": {
+          "prog": {
+            "faible": 0.0,
+            "moyen": 0.4,
+            "eleve": 0.6
+          },
+          "algo": {
+            "faible": 0.1,
+            "moyen": 0.9,
+            "eleve": 0.0
+          },
+          "interet": {
+            "faible": 0.0,
+            "moyen": 0.0,
+            "eleve": 1.0
+          }
+        },
+        "rang": 1
+      },
+      {
+        "code": "CYS",
+        "label": "Cybersécurité",
+        "entrees": {
+          "algo": 9,
+          "prog": 16,
+          "interet": 1.0
+        },
+        "variables_utilisees": [
+          "algo",
+          "prog",
+          "interet"
+        ],
+        "statut": "ok",
+        "degre": 60.92,
+        "interpretation": "Bonne adéquation",
+        "etiquette": "bonne",
+        "regles_activees": [
+          {
+            "id": "R18",
+            "p": "moyen",
+            "s": "eleve",
+            "i": "eleve",
+            "sortie": "bonne",
+            "texte": "SI niveau en algorithmique est moyen ET niveau en programmation est eleve ET intérêt pour la spécialité est eleve ALORS adéquation CYS est bonne",
+            "force": 0.6
+          },
+          {
+            "id": "R15",
+            "p": "moyen",
+            "s": "moyen",
+            "i": "eleve",
+            "sortie": "bonne",
+            "texte": "SI niveau en algorithmique est moyen ET niveau en programmation est moyen ET intérêt pour la spécialité est eleve ALORS adéquation CYS est bonne",
+            "force": 0.4
+          },
+          {
+            "id": "R6",
+            "p": "faible",
+            "s": "moyen",
+            "i": "eleve",
+            "sortie": "moyenne",
+            "texte": "SI niveau en algorithmique est faible ET niveau en programmation est moyen ET intérêt pour la spécialité est eleve ALORS adéquation CYS est moyenne",
+            "force": 0.1
+          },
+          {
+            "id": "R9",
+            "p": "faible",
+            "s": "eleve",
+            "i": "eleve",
+            "sortie": "moyenne",
+            "texte": "SI niveau en algorithmique est faible ET niveau en programmation est eleve ET intérêt pour la spécialité est eleve ALORS adéquation CYS est moyenne",
+            "force": 0.1
+          }
+        ],
+        "fuzzification": {
+          "algo": {
+            "faible": 0.1,
+            "moyen": 0.9,
+            "eleve": 0.0
+          },
+          "prog": {
+            "faible": 0.0,
+            "moyen": 0.4,
+            "eleve": 0.6
+          },
+          "interet": {
+            "faible": 0.0,
+            "moyen": 0.0,
+            "eleve": 1.0
+          }
+        },
+        "rang": 2
+      }
+    ],
+    "meilleure_specialite": "GL",
+    "meilleures_specialites": [
+      "GL"
+    ]
+  },
+  {
+    "nom": "Profil test 9",
+    "notes": {
+      "algo": 10,
+      "prog": 10,
+      "maths": 10
+    },
+    "interets": [
+      "IA"
+    ],
+    "evaluations": [
+      {
+        "code": "IA",
+        "label": "Intelligence Artificielle",
+        "entrees": {
+          "algo": 10,
+          "maths": 10,
+          "interet": 1.0
+        },
+        "variables_utilisees": [
+          "algo",
+          "maths",
+          "interet"
+        ],
+        "statut": "ok",
+        "degre": 65.0,
+        "interpretation": "Bonne adéquation",
+        "etiquette": "bonne",
+        "regles_activees": [
+          {
+            "id": "R15",
+            "p": "moyen",
+            "s": "moyen",
+            "i": "eleve",
+            "sortie": "bonne",
+            "texte": "SI niveau en algorithmique est moyen ET niveau en mathématiques est moyen ET intérêt pour la spécialité est eleve ALORS adéquation IA est bonne",
+            "force": 1.0
+          }
+        ],
+        "fuzzification": {
+          "algo": {
+            "faible": 0.0,
+            "moyen": 1.0,
+            "eleve": 0.0
+          },
+          "maths": {
+            "faible": 0.0,
+            "moyen": 1.0,
+            "eleve": 0.0
+          },
+          "interet": {
+            "faible": 0.0,
+            "moyen": 0.0,
+            "eleve": 1.0
+          }
+        },
+        "rang": 1
+      },
+      {
+        "code": "GL",
+        "label": "Génie Logiciel",
+        "entrees": {
+          "prog": 10,
+          "algo": 10,
+          "interet": 0.0
+        },
+        "variables_utilisees": [
+          "prog",
+          "algo",
+          "interet"
+        ],
+        "statut": "ok",
+        "degre": 40.0,
+        "interpretation": "Adéquation moyenne",
+        "etiquette": "moyenne",
+        "regles_activees": [
+          {
+            "id": "R13",
+            "p": "moyen",
+            "s": "moyen",
+            "i": "faible",
+            "sortie": "moyenne",
+            "texte": "SI niveau en programmation est moyen ET niveau en algorithmique est moyen ET intérêt pour la spécialité est faible ALORS adéquation GL est moyenne",
+            "force": 1.0
+          }
+        ],
+        "fuzzification": {
+          "prog": {
+            "faible": 0.0,
+            "moyen": 1.0,
+            "eleve": 0.0
+          },
+          "algo": {
+            "faible": 0.0,
+            "moyen": 1.0,
+            "eleve": 0.0
+          },
+          "interet": {
+            "faible": 1.0,
+            "moyen": 0.0,
+            "eleve": 0.0
+          }
+        },
+        "rang": 2
+      },
+      {
+        "code": "CYS",
+        "label": "Cybersécurité",
+        "entrees": {
+          "algo": 10,
+          "prog": 10,
+          "interet": 0.0
+        },
+        "variables_utilisees": [
+          "algo",
+          "prog",
+          "interet"
+        ],
+        "statut": "ok",
+        "degre": 40.0,
+        "interpretation": "Adéquation moyenne",
+        "etiquette": "moyenne",
+        "regles_activees": [
+          {
+            "id": "R13",
+            "p": "moyen",
+            "s": "moyen",
+            "i": "faible",
+            "sortie": "moyenne",
+            "texte": "SI niveau en algorithmique est moyen ET niveau en programmation est moyen ET intérêt pour la spécialité est faible ALORS adéquation CYS est moyenne",
+            "force": 1.0
+          }
+        ],
+        "fuzzification": {
+          "algo": {
+            "faible": 0.0,
+            "moyen": 1.0,
+            "eleve": 0.0
+          },
+          "prog": {
+            "faible": 0.0,
+            "moyen": 1.0,
+            "eleve": 0.0
+          },
+          "interet": {
+            "faible": 1.0,
+            "moyen": 0.0,
+            "eleve": 0.0
+          }
+        },
+        "rang": 3
+      }
+    ],
+    "meilleure_specialite": "IA",
+    "meilleures_specialites": [
+      "IA"
+    ]
+  },
+  {
+    "nom": "Profil test 10",
+    "notes": {
+      "algo": 14,
+      "prog": 14,
+      "maths": 14
+    },
+    "interets": [
+      "GL",
+      "IA"
+    ],
+    "evaluations": [
+      {
+        "code": "IA",
+        "label": "Intelligence Artificielle",
+        "entrees": {
+          "algo": 14,
+          "maths": 14,
+          "interet": 1.0
+        },
+        "variables_utilisees": [
+          "algo",
+          "maths",
+          "interet"
+        ],
+        "statut": "ok",
+        "degre": 72.95,
+        "interpretation": "Bonne adéquation",
+        "etiquette": "bonne",
+        "regles_activees": [
+          {
+            "id": "R15",
+            "p": "moyen",
+            "s": "moyen",
+            "i": "eleve",
+            "sortie": "bonne",
+            "texte": "SI niveau en algorithmique est moyen ET niveau en mathématiques est moyen ET intérêt pour la spécialité est eleve ALORS adéquation IA est bonne",
+            "force": 0.6
+          },
+          {
+            "id": "R18",
+            "p": "moyen",
+            "s": "eleve",
+            "i": "eleve",
+            "sortie": "bonne",
+            "texte": "SI niveau en algorithmique est moyen ET niveau en mathématiques est eleve ET intérêt pour la spécialité est eleve ALORS adéquation IA est bonne",
+            "force": 0.4
+          },
+          {
+            "id": "R24",
+            "p": "eleve",
+            "s": "moyen",
+            "i": "eleve",
+            "sortie": "excellente",
+            "texte": "SI niveau en algorithmique est eleve ET niveau en mathématiques est moyen ET intérêt pour la spécialité est eleve ALORS adéquation IA est excellente",
+            "force": 0.4
+          },
+          {
+            "id": "R27",
+            "p": "eleve",
+            "s": "eleve",
+            "i": "eleve",
+            "sortie": "excellente",
+            "texte": "SI niveau en algorithmique est eleve ET niveau en mathématiques est eleve ET intérêt pour la spécialité est eleve ALORS adéquation IA est excellente",
+            "force": 0.4
+          }
+        ],
+        "fuzzification": {
+          "algo": {
+            "faible": 0.0,
+            "moyen": 0.6,
+            "eleve": 0.4
+          },
+          "maths": {
+            "faible": 0.0,
+            "moyen": 0.6,
+            "eleve": 0.4
+          },
+          "interet": {
+            "faible": 0.0,
+            "moyen": 0.0,
+            "eleve": 1.0
+          }
+        },
+        "rang": 1
+      },
+      {
+        "code": "GL",
+        "label": "Génie Logiciel",
+        "entrees": {
+          "prog": 14,
+          "algo": 14,
+          "interet": 1.0
+        },
+        "variables_utilisees": [
+          "prog",
+          "algo",
+          "interet"
+        ],
+        "statut": "ok",
+        "degre": 72.95,
+        "interpretation": "Bonne adéquation",
+        "etiquette": "bonne",
+        "regles_activees": [
+          {
+            "id": "R15",
+            "p": "moyen",
+            "s": "moyen",
+            "i": "eleve",
+            "sortie": "bonne",
+            "texte": "SI niveau en programmation est moyen ET niveau en algorithmique est moyen ET intérêt pour la spécialité est eleve ALORS adéquation GL est bonne",
+            "force": 0.6
+          },
+          {
+            "id": "R18",
+            "p": "moyen",
+            "s": "eleve",
+            "i": "eleve",
+            "sortie": "bonne",
+            "texte": "SI niveau en programmation est moyen ET niveau en algorithmique est eleve ET intérêt pour la spécialité est eleve ALORS adéquation GL est bonne",
+            "force": 0.4
+          },
+          {
+            "id": "R24",
+            "p": "eleve",
+            "s": "moyen",
+            "i": "eleve",
+            "sortie": "excellente",
+            "texte": "SI niveau en programmation est eleve ET niveau en algorithmique est moyen ET intérêt pour la spécialité est eleve ALORS adéquation GL est excellente",
+            "force": 0.4
+          },
+          {
+            "id": "R27",
+            "p": "eleve",
+            "s": "eleve",
+            "i": "eleve",
+            "sortie": "excellente",
+            "texte": "SI niveau en programmation est eleve ET niveau en algorithmique est eleve ET intérêt pour la spécialité est eleve ALORS adéquation GL est excellente",
+            "force": 0.4
+          }
+        ],
+        "fuzzification": {
+          "prog": {
+            "faible": 0.0,
+            "moyen": 0.6,
+            "eleve": 0.4
+          },
+          "algo": {
+            "faible": 0.0,
+            "moyen": 0.6,
+            "eleve": 0.4
+          },
+          "interet": {
+            "faible": 0.0,
+            "moyen": 0.0,
+            "eleve": 1.0
+          }
+        },
+        "rang": 2
+      },
+      {
+        "code": "CYS",
+        "label": "Cybersécurité",
+        "entrees": {
+          "algo": 14,
+          "prog": 14,
+          "interet": 0.0
+        },
+        "variables_utilisees": [
+          "algo",
+          "prog",
+          "interet"
+        ],
+        "statut": "ok",
+        "degre": 50.63,
+        "interpretation": "Adéquation moyenne",
+        "etiquette": "moyenne",
+        "regles_activees": [
+          {
+            "id": "R13",
+            "p": "moyen",
+            "s": "moyen",
+            "i": "faible",
+            "sortie": "moyenne",
+            "texte": "SI niveau en algorithmique est moyen ET niveau en programmation est moyen ET intérêt pour la spécialité est faible ALORS adéquation CYS est moyenne",
+            "force": 0.6
+          },
+          {
+            "id": "R16",
+            "p": "moyen",
+            "s": "eleve",
+            "i": "faible",
+            "sortie": "moyenne",
+            "texte": "SI niveau en algorithmique est moyen ET niveau en programmation est eleve ET intérêt pour la spécialité est faible ALORS adéquation CYS est moyenne",
+            "force": 0.4
+          },
+          {
+            "id": "R22",
+            "p": "eleve",
+            "s": "moyen",
+            "i": "faible",
+            "sortie": "moyenne",
+            "texte": "SI niveau en algorithmique est eleve ET niveau en programmation est moyen ET intérêt pour la spécialité est faible ALORS adéquation CYS est moyenne",
+            "force": 0.4
+          },
+          {
+            "id": "R25",
+            "p": "eleve",
+            "s": "eleve",
+            "i": "faible",
+            "sortie": "bonne",
+            "texte": "SI niveau en algorithmique est eleve ET niveau en programmation est eleve ET intérêt pour la spécialité est faible ALORS adéquation CYS est bonne",
+            "force": 0.4
+          }
+        ],
+        "fuzzification": {
+          "algo": {
+            "faible": 0.0,
+            "moyen": 0.6,
+            "eleve": 0.4
+          },
+          "prog": {
+            "faible": 0.0,
+            "moyen": 0.6,
+            "eleve": 0.4
+          },
+          "interet": {
+            "faible": 1.0,
+            "moyen": 0.0,
+            "eleve": 0.0
+          }
+        },
+        "rang": 3
+      }
+    ],
+    "meilleure_specialite": "IA",
+    "meilleures_specialites": [
+      "IA",
+      "GL"
+    ]
+  },
+  {
+    "nom": "Profil incomplet (algo absente)",
+    "notes": {
+      "algo": null,
+      "prog": 12,
+      "maths": 14
+    },
+    "interets": [
+      "IA"
+    ],
+    "evaluations": [
+      {
+        "code": "IA",
+        "label": "Intelligence Artificielle",
+        "entrees": {
+          "algo": null,
+          "maths": 14,
+          "interet": 1.0
+        },
+        "variables_utilisees": [
+          "algo",
+          "maths",
+          "interet"
+        ],
+        "statut": "donnees_insuffisantes",
+        "degre": null,
+        "interpretation": "Données insuffisantes",
+        "etiquette": null,
+        "manquantes": [
+          "niveau en algorithmique"
+        ],
+        "regles_activees": [],
+        "fuzzification": {}
+      },
+      {
+        "code": "GL",
+        "label": "Génie Logiciel",
+        "entrees": {
+          "prog": 12,
+          "algo": null,
+          "interet": 0.0
+        },
+        "variables_utilisees": [
+          "prog",
+          "algo",
+          "interet"
+        ],
+        "statut": "donnees_insuffisantes",
+        "degre": null,
+        "interpretation": "Données insuffisantes",
+        "etiquette": null,
+        "manquantes": [
+          "niveau en algorithmique"
+        ],
+        "regles_activees": [],
+        "fuzzification": {}
+      },
+      {
+        "code": "CYS",
+        "label": "Cybersécurité",
+        "entrees": {
+          "algo": null,
+          "prog": 12,
+          "interet": 0.0
+        },
+        "variables_utilisees": [
+          "algo",
+          "prog",
+          "interet"
+        ],
+        "statut": "donnees_insuffisantes",
+        "degre": null,
+        "interpretation": "Données insuffisantes",
+        "etiquette": null,
+        "manquantes": [
+          "niveau en algorithmique"
+        ],
+        "regles_activees": [],
+        "fuzzification": {}
+      }
+    ],
+    "meilleure_specialite": null,
+    "meilleures_specialites": []
+  }
+]

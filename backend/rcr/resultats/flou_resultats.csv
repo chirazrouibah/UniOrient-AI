@@ -1,0 +1,12 @@
+﻿nom;algo;prog;maths;interets;IA;GL;CYS;meilleure
+Profil test 1;17;12;16;IA;78.36;46.57;46.57;IA
+Profil test 2;15;17;11;GL;44.5;77.3;52.5;GL
+Profil test 3;10;15;12;CYS;40.0;40.0;65.0;CYS
+Profil test 4;8;9;10;-;34.53;34.53;34.53;IA
+Profil test 5;16;16;16;IA+GL+CYS;76.87;76.87;76.87;IA
+Profil test 6;18;18;18;-;58.7;58.7;58.7;IA
+Profil test 7;14;8;15;IA;73.58;33.91;33.91;IA
+Profil test 8;9;16;15;GL+CYS;36.32;72.67;60.92;GL
+Profil test 9;10;10;10;IA;65.0;40.0;40.0;IA
+Profil test 10;14;14;14;IA+GL;72.95;72.95;50.63;IA
+Profil incomplet (algo absente);;12;14;IA;;;;-

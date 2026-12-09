@@ -1,0 +1,2114 @@
+[
+  {
+    "profil": {
+      "nom": "Profil test 1",
+      "algo": 17.0,
+      "prog": 12.0,
+      "maths": 16.0,
+      "interets": [
+        "IA"
+      ],
+      "niveau_interet": "Moyen"
+    },
+    "defaut": {
+      "provisoire": [
+        "Acces_IA",
+        "Acces_GL",
+        "Acces_CS",
+        "Reco_IA"
+      ],
+      "finale": [
+        "Acces_IA",
+        "Acces_GL",
+        "Acces_CS",
+        "Reco_IA"
+      ],
+      "revisions": [],
+      "accessibles": [
+        "Acces_IA",
+        "Acces_GL",
+        "Acces_CS"
+      ],
+      "recommandations": [
+        "Reco_IA"
+      ],
+      "details": [
+        {
+          "regle": "RD1",
+          "conclusion": "Acces_IA",
+          "precondition": "algo >= 10",
+          "provisoire": true,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": true,
+          "justification": "Acces_IA retenue par RD1 (algo >= 10)."
+        },
+        {
+          "regle": "RD2",
+          "conclusion": "Acces_GL",
+          "precondition": "prog >= 10",
+          "provisoire": true,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": true,
+          "justification": "Acces_GL retenue par RD2 (prog >= 10)."
+        },
+        {
+          "regle": "RD3",
+          "conclusion": "Acces_CS",
+          "precondition": "prog >= 10",
+          "provisoire": true,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": true,
+          "justification": "Acces_CS retenue par RD3 (prog >= 10)."
+        },
+        {
+          "regle": "RD4",
+          "conclusion": "Reco_IA",
+          "precondition": "Interet_IA et algo >= 14",
+          "provisoire": true,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": true,
+          "justification": "Reco_IA retenue par RD4 (Interet_IA et algo >= 14)."
+        },
+        {
+          "regle": "RD5",
+          "conclusion": "Reco_GL",
+          "precondition": "Interet_GL et prog >= 14",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD5 non applicable : Interet_GL et prog >= 14 non établi."
+        },
+        {
+          "regle": "RD6",
+          "conclusion": "Reco_CS",
+          "precondition": "Interet_CS et prog >= 14",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD6 non applicable : Interet_CS et prog >= 14 non établi."
+        }
+      ],
+      "choix": {
+        "specialite": "IA",
+        "regle": "RD7",
+        "score": 16.5,
+        "partiel": false,
+        "candidats": [
+          "IA"
+        ],
+        "justification": "IA choisie par RD7 parmi les recommandations (IA=16.5) ; priorité : intérêt coché, puis score, puis ordre IA > GL > CS."
+      }
+    },
+    "classique": {
+      "accessibles": [
+        "Acces_IA",
+        "Acces_GL",
+        "Acces_CS"
+      ],
+      "recommandations": [
+        "Reco_IA"
+      ]
+    },
+    "choix_classique": {
+      "specialite": "IA",
+      "regle": "RD7",
+      "score": 16.5,
+      "partiel": false,
+      "candidats": [
+        "IA"
+      ],
+      "justification": "IA choisie par RD7 parmi les recommandations (IA=16.5) ; priorité : intérêt coché, puis score, puis ordre IA > GL > CS."
+    }
+  },
+  {
+    "profil": {
+      "nom": "Profil test 2",
+      "algo": 15.0,
+      "prog": 17.0,
+      "maths": 11.0,
+      "interets": [
+        "GL"
+      ],
+      "niveau_interet": "Faible"
+    },
+    "defaut": {
+      "provisoire": [
+        "Acces_IA",
+        "Acces_GL",
+        "Acces_CS"
+      ],
+      "finale": [
+        "Acces_IA",
+        "Acces_GL",
+        "Acces_CS"
+      ],
+      "revisions": [],
+      "accessibles": [
+        "Acces_IA",
+        "Acces_GL",
+        "Acces_CS"
+      ],
+      "recommandations": [],
+      "details": [
+        {
+          "regle": "RD1",
+          "conclusion": "Acces_IA",
+          "precondition": "algo >= 10",
+          "provisoire": true,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": true,
+          "justification": "Acces_IA retenue par RD1 (algo >= 10)."
+        },
+        {
+          "regle": "RD2",
+          "conclusion": "Acces_GL",
+          "precondition": "prog >= 10",
+          "provisoire": true,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": true,
+          "justification": "Acces_GL retenue par RD2 (prog >= 10)."
+        },
+        {
+          "regle": "RD3",
+          "conclusion": "Acces_CS",
+          "precondition": "prog >= 10",
+          "provisoire": true,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": true,
+          "justification": "Acces_CS retenue par RD3 (prog >= 10)."
+        },
+        {
+          "regle": "RD4",
+          "conclusion": "Reco_IA",
+          "precondition": "Interet_IA et algo >= 14",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD4 non applicable : Interet_IA et algo >= 14 non établi."
+        },
+        {
+          "regle": "RD5",
+          "conclusion": "Reco_GL",
+          "precondition": "Interet_GL et prog >= 14",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD5 non applicable : Interet_GL et prog >= 14 non établi."
+        },
+        {
+          "regle": "RD6",
+          "conclusion": "Reco_CS",
+          "precondition": "Interet_CS et prog >= 14",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD6 non applicable : Interet_CS et prog >= 14 non établi."
+        }
+      ],
+      "choix": {
+        "specialite": "GL",
+        "regle": "RD8",
+        "score": 17.0,
+        "partiel": false,
+        "candidats": [
+          "GL",
+          "CS",
+          "IA"
+        ],
+        "justification": "GL choisie par RD8 parmi les spécialités accessibles (GL=17.0, CS=16.0, IA=13.0) ; priorité : intérêt coché, puis score, puis ordre IA > GL > CS."
+      }
+    },
+    "classique": {
+      "accessibles": [
+        "Acces_IA",
+        "Acces_GL",
+        "Acces_CS"
+      ],
+      "recommandations": []
+    },
+    "choix_classique": {
+      "specialite": "GL",
+      "regle": "RD8",
+      "score": 17.0,
+      "partiel": false,
+      "candidats": [
+        "GL",
+        "CS",
+        "IA"
+      ],
+      "justification": "GL choisie par RD8 parmi les spécialités accessibles (GL=17.0, CS=16.0, IA=13.0) ; priorité : intérêt coché, puis score, puis ordre IA > GL > CS."
+    }
+  },
+  {
+    "profil": {
+      "nom": "Profil test 3",
+      "algo": 10.0,
+      "prog": 15.0,
+      "maths": 12.0,
+      "interets": [
+        "CS"
+      ],
+      "niveau_interet": "Eleve"
+    },
+    "defaut": {
+      "provisoire": [
+        "Acces_IA",
+        "Acces_GL",
+        "Acces_CS",
+        "Reco_CS"
+      ],
+      "finale": [
+        "Acces_IA",
+        "Acces_GL",
+        "Acces_CS",
+        "Reco_CS"
+      ],
+      "revisions": [],
+      "accessibles": [
+        "Acces_IA",
+        "Acces_GL",
+        "Acces_CS"
+      ],
+      "recommandations": [
+        "Reco_CS"
+      ],
+      "details": [
+        {
+          "regle": "RD1",
+          "conclusion": "Acces_IA",
+          "precondition": "algo >= 10",
+          "provisoire": true,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": true,
+          "justification": "Acces_IA retenue par RD1 (algo >= 10)."
+        },
+        {
+          "regle": "RD2",
+          "conclusion": "Acces_GL",
+          "precondition": "prog >= 10",
+          "provisoire": true,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": true,
+          "justification": "Acces_GL retenue par RD2 (prog >= 10)."
+        },
+        {
+          "regle": "RD3",
+          "conclusion": "Acces_CS",
+          "precondition": "prog >= 10",
+          "provisoire": true,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": true,
+          "justification": "Acces_CS retenue par RD3 (prog >= 10)."
+        },
+        {
+          "regle": "RD4",
+          "conclusion": "Reco_IA",
+          "precondition": "Interet_IA et algo >= 14",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD4 non applicable : Interet_IA et algo >= 14 non établi."
+        },
+        {
+          "regle": "RD5",
+          "conclusion": "Reco_GL",
+          "precondition": "Interet_GL et prog >= 14",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD5 non applicable : Interet_GL et prog >= 14 non établi."
+        },
+        {
+          "regle": "RD6",
+          "conclusion": "Reco_CS",
+          "precondition": "Interet_CS et prog >= 14",
+          "provisoire": true,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": true,
+          "justification": "Reco_CS retenue par RD6 (Interet_CS et prog >= 14)."
+        }
+      ],
+      "choix": {
+        "specialite": "CS",
+        "regle": "RD7",
+        "score": 12.5,
+        "partiel": false,
+        "candidats": [
+          "CS"
+        ],
+        "justification": "CS choisie par RD7 parmi les recommandations (CS=12.5) ; priorité : intérêt coché, puis score, puis ordre IA > GL > CS."
+      }
+    },
+    "classique": {
+      "accessibles": [
+        "Acces_IA",
+        "Acces_GL",
+        "Acces_CS"
+      ],
+      "recommandations": [
+        "Reco_CS"
+      ]
+    },
+    "choix_classique": {
+      "specialite": "CS",
+      "regle": "RD7",
+      "score": 12.5,
+      "partiel": false,
+      "candidats": [
+        "CS"
+      ],
+      "justification": "CS choisie par RD7 parmi les recommandations (CS=12.5) ; priorité : intérêt coché, puis score, puis ordre IA > GL > CS."
+    }
+  },
+  {
+    "profil": {
+      "nom": "Profil test 4",
+      "algo": 8.0,
+      "prog": 9.0,
+      "maths": 10.0,
+      "interets": [
+        "CS"
+      ],
+      "niveau_interet": "Moyen"
+    },
+    "defaut": {
+      "provisoire": [],
+      "finale": [],
+      "revisions": [],
+      "accessibles": [],
+      "recommandations": [],
+      "details": [
+        {
+          "regle": "RD1",
+          "conclusion": "Acces_IA",
+          "precondition": "algo >= 10",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD1 non applicable : algo >= 10 non établi."
+        },
+        {
+          "regle": "RD2",
+          "conclusion": "Acces_GL",
+          "precondition": "prog >= 10",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD2 non applicable : prog >= 10 non établi."
+        },
+        {
+          "regle": "RD3",
+          "conclusion": "Acces_CS",
+          "precondition": "prog >= 10",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD3 non applicable : prog >= 10 non établi."
+        },
+        {
+          "regle": "RD4",
+          "conclusion": "Reco_IA",
+          "precondition": "Interet_IA et algo >= 14",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD4 non applicable : Interet_IA et algo >= 14 non établi."
+        },
+        {
+          "regle": "RD5",
+          "conclusion": "Reco_GL",
+          "precondition": "Interet_GL et prog >= 14",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD5 non applicable : Interet_GL et prog >= 14 non établi."
+        },
+        {
+          "regle": "RD6",
+          "conclusion": "Reco_CS",
+          "precondition": "Interet_CS et prog >= 14",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD6 non applicable : Interet_CS et prog >= 14 non établi."
+        }
+      ],
+      "choix": {
+        "specialite": null,
+        "regle": null,
+        "score": null,
+        "partiel": false,
+        "candidats": [],
+        "justification": "Aucun choix : aucune spécialité accessible ou recommandée ne subsiste après révision (RD9)."
+      }
+    },
+    "classique": {
+      "accessibles": [],
+      "recommandations": []
+    },
+    "choix_classique": {
+      "specialite": null,
+      "regle": null,
+      "score": null,
+      "partiel": false,
+      "candidats": [],
+      "justification": "Aucun choix : aucune spécialité accessible ou recommandée ne subsiste après révision (RD9)."
+    }
+  },
+  {
+    "profil": {
+      "nom": "Profil test 5",
+      "algo": 16.0,
+      "prog": 16.0,
+      "maths": 16.0,
+      "interets": [
+        "IA"
+      ],
+      "niveau_interet": "Eleve"
+    },
+    "defaut": {
+      "provisoire": [
+        "Acces_IA",
+        "Acces_GL",
+        "Acces_CS",
+        "Reco_IA"
+      ],
+      "finale": [
+        "Acces_IA",
+        "Acces_GL",
+        "Acces_CS",
+        "Reco_IA"
+      ],
+      "revisions": [],
+      "accessibles": [
+        "Acces_IA",
+        "Acces_GL",
+        "Acces_CS"
+      ],
+      "recommandations": [
+        "Reco_IA"
+      ],
+      "details": [
+        {
+          "regle": "RD1",
+          "conclusion": "Acces_IA",
+          "precondition": "algo >= 10",
+          "provisoire": true,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": true,
+          "justification": "Acces_IA retenue par RD1 (algo >= 10)."
+        },
+        {
+          "regle": "RD2",
+          "conclusion": "Acces_GL",
+          "precondition": "prog >= 10",
+          "provisoire": true,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": true,
+          "justification": "Acces_GL retenue par RD2 (prog >= 10)."
+        },
+        {
+          "regle": "RD3",
+          "conclusion": "Acces_CS",
+          "precondition": "prog >= 10",
+          "provisoire": true,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": true,
+          "justification": "Acces_CS retenue par RD3 (prog >= 10)."
+        },
+        {
+          "regle": "RD4",
+          "conclusion": "Reco_IA",
+          "precondition": "Interet_IA et algo >= 14",
+          "provisoire": true,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": true,
+          "justification": "Reco_IA retenue par RD4 (Interet_IA et algo >= 14)."
+        },
+        {
+          "regle": "RD5",
+          "conclusion": "Reco_GL",
+          "precondition": "Interet_GL et prog >= 14",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD5 non applicable : Interet_GL et prog >= 14 non établi."
+        },
+        {
+          "regle": "RD6",
+          "conclusion": "Reco_CS",
+          "precondition": "Interet_CS et prog >= 14",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD6 non applicable : Interet_CS et prog >= 14 non établi."
+        }
+      ],
+      "choix": {
+        "specialite": "IA",
+        "regle": "RD7",
+        "score": 16.0,
+        "partiel": false,
+        "candidats": [
+          "IA"
+        ],
+        "justification": "IA choisie par RD7 parmi les recommandations (IA=16.0) ; priorité : intérêt coché, puis score, puis ordre IA > GL > CS."
+      }
+    },
+    "classique": {
+      "accessibles": [
+        "Acces_IA",
+        "Acces_GL",
+        "Acces_CS"
+      ],
+      "recommandations": [
+        "Reco_IA"
+      ]
+    },
+    "choix_classique": {
+      "specialite": "IA",
+      "regle": "RD7",
+      "score": 16.0,
+      "partiel": false,
+      "candidats": [
+        "IA"
+      ],
+      "justification": "IA choisie par RD7 parmi les recommandations (IA=16.0) ; priorité : intérêt coché, puis score, puis ordre IA > GL > CS."
+    }
+  },
+  {
+    "profil": {
+      "nom": "Profil test 6",
+      "algo": 18.0,
+      "prog": 18.0,
+      "maths": 18.0,
+      "interets": [
+        "GL"
+      ],
+      "niveau_interet": "Moyen"
+    },
+    "defaut": {
+      "provisoire": [
+        "Acces_IA",
+        "Acces_GL",
+        "Acces_CS",
+        "Reco_GL"
+      ],
+      "finale": [
+        "Acces_IA",
+        "Acces_GL",
+        "Acces_CS",
+        "Reco_GL"
+      ],
+      "revisions": [],
+      "accessibles": [
+        "Acces_IA",
+        "Acces_GL",
+        "Acces_CS"
+      ],
+      "recommandations": [
+        "Reco_GL"
+      ],
+      "details": [
+        {
+          "regle": "RD1",
+          "conclusion": "Acces_IA",
+          "precondition": "algo >= 10",
+          "provisoire": true,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": true,
+          "justification": "Acces_IA retenue par RD1 (algo >= 10)."
+        },
+        {
+          "regle": "RD2",
+          "conclusion": "Acces_GL",
+          "precondition": "prog >= 10",
+          "provisoire": true,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": true,
+          "justification": "Acces_GL retenue par RD2 (prog >= 10)."
+        },
+        {
+          "regle": "RD3",
+          "conclusion": "Acces_CS",
+          "precondition": "prog >= 10",
+          "provisoire": true,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": true,
+          "justification": "Acces_CS retenue par RD3 (prog >= 10)."
+        },
+        {
+          "regle": "RD4",
+          "conclusion": "Reco_IA",
+          "precondition": "Interet_IA et algo >= 14",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD4 non applicable : Interet_IA et algo >= 14 non établi."
+        },
+        {
+          "regle": "RD5",
+          "conclusion": "Reco_GL",
+          "precondition": "Interet_GL et prog >= 14",
+          "provisoire": true,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": true,
+          "justification": "Reco_GL retenue par RD5 (Interet_GL et prog >= 14)."
+        },
+        {
+          "regle": "RD6",
+          "conclusion": "Reco_CS",
+          "precondition": "Interet_CS et prog >= 14",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD6 non applicable : Interet_CS et prog >= 14 non établi."
+        }
+      ],
+      "choix": {
+        "specialite": "GL",
+        "regle": "RD7",
+        "score": 18.0,
+        "partiel": false,
+        "candidats": [
+          "GL"
+        ],
+        "justification": "GL choisie par RD7 parmi les recommandations (GL=18.0) ; priorité : intérêt coché, puis score, puis ordre IA > GL > CS."
+      }
+    },
+    "classique": {
+      "accessibles": [
+        "Acces_IA",
+        "Acces_GL",
+        "Acces_CS"
+      ],
+      "recommandations": [
+        "Reco_GL"
+      ]
+    },
+    "choix_classique": {
+      "specialite": "GL",
+      "regle": "RD7",
+      "score": 18.0,
+      "partiel": false,
+      "candidats": [
+        "GL"
+      ],
+      "justification": "GL choisie par RD7 parmi les recommandations (GL=18.0) ; priorité : intérêt coché, puis score, puis ordre IA > GL > CS."
+    }
+  },
+  {
+    "profil": {
+      "nom": "Profil test 7",
+      "algo": 14.0,
+      "prog": 8.0,
+      "maths": 15.0,
+      "interets": [
+        "IA"
+      ],
+      "niveau_interet": "Faible"
+    },
+    "defaut": {
+      "provisoire": [
+        "Acces_IA"
+      ],
+      "finale": [
+        "Acces_IA"
+      ],
+      "revisions": [],
+      "accessibles": [
+        "Acces_IA"
+      ],
+      "recommandations": [],
+      "details": [
+        {
+          "regle": "RD1",
+          "conclusion": "Acces_IA",
+          "precondition": "algo >= 10",
+          "provisoire": true,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": true,
+          "justification": "Acces_IA retenue par RD1 (algo >= 10)."
+        },
+        {
+          "regle": "RD2",
+          "conclusion": "Acces_GL",
+          "precondition": "prog >= 10",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD2 non applicable : prog >= 10 non établi."
+        },
+        {
+          "regle": "RD3",
+          "conclusion": "Acces_CS",
+          "precondition": "prog >= 10",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD3 non applicable : prog >= 10 non établi."
+        },
+        {
+          "regle": "RD4",
+          "conclusion": "Reco_IA",
+          "precondition": "Interet_IA et algo >= 14",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD4 non applicable : Interet_IA et algo >= 14 non établi."
+        },
+        {
+          "regle": "RD5",
+          "conclusion": "Reco_GL",
+          "precondition": "Interet_GL et prog >= 14",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD5 non applicable : Interet_GL et prog >= 14 non établi."
+        },
+        {
+          "regle": "RD6",
+          "conclusion": "Reco_CS",
+          "precondition": "Interet_CS et prog >= 14",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD6 non applicable : Interet_CS et prog >= 14 non établi."
+        }
+      ],
+      "choix": {
+        "specialite": "IA",
+        "regle": "RD8",
+        "score": 14.5,
+        "partiel": false,
+        "candidats": [
+          "IA"
+        ],
+        "justification": "IA choisie par RD8 parmi les spécialités accessibles (IA=14.5) ; priorité : intérêt coché, puis score, puis ordre IA > GL > CS."
+      }
+    },
+    "classique": {
+      "accessibles": [],
+      "recommandations": []
+    },
+    "choix_classique": {
+      "specialite": null,
+      "regle": null,
+      "score": null,
+      "partiel": false,
+      "candidats": [],
+      "justification": "Aucun choix : aucune spécialité accessible ou recommandée ne subsiste après révision (RD9)."
+    }
+  },
+  {
+    "profil": {
+      "nom": "Profil test 8",
+      "algo": 9.0,
+      "prog": 16.0,
+      "maths": 15.0,
+      "interets": [
+        "GL"
+      ],
+      "niveau_interet": "Moyen"
+    },
+    "defaut": {
+      "provisoire": [
+        "Acces_GL",
+        "Acces_CS",
+        "Reco_GL"
+      ],
+      "finale": [
+        "Acces_CS"
+      ],
+      "revisions": [
+        "Acces_GL",
+        "Reco_GL"
+      ],
+      "accessibles": [
+        "Acces_CS"
+      ],
+      "recommandations": [],
+      "details": [
+        {
+          "regle": "RD1",
+          "conclusion": "Acces_IA",
+          "precondition": "algo >= 10",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD1 non applicable : algo >= 10 non établi."
+        },
+        {
+          "regle": "RD2",
+          "conclusion": "Acces_GL",
+          "precondition": "prog >= 10",
+          "provisoire": true,
+          "exceptions": [
+            {
+              "id": "E2a",
+              "condition": "algo < 10",
+              "valeur": 9.0
+            }
+          ],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "Acces_GL conclue provisoirement par RD2, puis RETIRÉE (révision) : exception E2a (algo < 10, valeur 9.0)."
+        },
+        {
+          "regle": "RD3",
+          "conclusion": "Acces_CS",
+          "precondition": "prog >= 10",
+          "provisoire": true,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": true,
+          "justification": "Acces_CS retenue par RD3 (prog >= 10)."
+        },
+        {
+          "regle": "RD4",
+          "conclusion": "Reco_IA",
+          "precondition": "Interet_IA et algo >= 14",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD4 non applicable : Interet_IA et algo >= 14 non établi."
+        },
+        {
+          "regle": "RD5",
+          "conclusion": "Reco_GL",
+          "precondition": "Interet_GL et prog >= 14",
+          "provisoire": true,
+          "exceptions": [
+            {
+              "id": "E5a",
+              "condition": "algo < 14",
+              "valeur": 9.0
+            }
+          ],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "Reco_GL conclue provisoirement par RD5, puis RETIRÉE (révision) : exception E5a (algo < 14, valeur 9.0)."
+        },
+        {
+          "regle": "RD6",
+          "conclusion": "Reco_CS",
+          "precondition": "Interet_CS et prog >= 14",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD6 non applicable : Interet_CS et prog >= 14 non établi."
+        }
+      ],
+      "choix": {
+        "specialite": "CS",
+        "regle": "RD8",
+        "score": 12.5,
+        "partiel": false,
+        "candidats": [
+          "CS"
+        ],
+        "justification": "CS choisie par RD8 parmi les spécialités accessibles (CS=12.5) ; priorité : intérêt coché, puis score, puis ordre IA > GL > CS."
+      }
+    },
+    "classique": {
+      "accessibles": [],
+      "recommandations": []
+    },
+    "choix_classique": {
+      "specialite": null,
+      "regle": null,
+      "score": null,
+      "partiel": false,
+      "candidats": [],
+      "justification": "Aucun choix : aucune spécialité accessible ou recommandée ne subsiste après révision (RD9)."
+    }
+  },
+  {
+    "profil": {
+      "nom": "Profil test 9",
+      "algo": 10.0,
+      "prog": 10.0,
+      "maths": 10.0,
+      "interets": [
+        "IA"
+      ],
+      "niveau_interet": "Eleve"
+    },
+    "defaut": {
+      "provisoire": [
+        "Acces_IA",
+        "Acces_GL",
+        "Acces_CS"
+      ],
+      "finale": [
+        "Acces_IA",
+        "Acces_GL",
+        "Acces_CS"
+      ],
+      "revisions": [],
+      "accessibles": [
+        "Acces_IA",
+        "Acces_GL",
+        "Acces_CS"
+      ],
+      "recommandations": [],
+      "details": [
+        {
+          "regle": "RD1",
+          "conclusion": "Acces_IA",
+          "precondition": "algo >= 10",
+          "provisoire": true,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": true,
+          "justification": "Acces_IA retenue par RD1 (algo >= 10)."
+        },
+        {
+          "regle": "RD2",
+          "conclusion": "Acces_GL",
+          "precondition": "prog >= 10",
+          "provisoire": true,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": true,
+          "justification": "Acces_GL retenue par RD2 (prog >= 10)."
+        },
+        {
+          "regle": "RD3",
+          "conclusion": "Acces_CS",
+          "precondition": "prog >= 10",
+          "provisoire": true,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": true,
+          "justification": "Acces_CS retenue par RD3 (prog >= 10)."
+        },
+        {
+          "regle": "RD4",
+          "conclusion": "Reco_IA",
+          "precondition": "Interet_IA et algo >= 14",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD4 non applicable : Interet_IA et algo >= 14 non établi."
+        },
+        {
+          "regle": "RD5",
+          "conclusion": "Reco_GL",
+          "precondition": "Interet_GL et prog >= 14",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD5 non applicable : Interet_GL et prog >= 14 non établi."
+        },
+        {
+          "regle": "RD6",
+          "conclusion": "Reco_CS",
+          "precondition": "Interet_CS et prog >= 14",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD6 non applicable : Interet_CS et prog >= 14 non établi."
+        }
+      ],
+      "choix": {
+        "specialite": "IA",
+        "regle": "RD8",
+        "score": 10.0,
+        "partiel": false,
+        "candidats": [
+          "IA",
+          "GL",
+          "CS"
+        ],
+        "justification": "IA choisie par RD8 parmi les spécialités accessibles (IA=10.0, GL=10.0, CS=10.0) ; priorité : intérêt coché, puis score, puis ordre IA > GL > CS."
+      }
+    },
+    "classique": {
+      "accessibles": [
+        "Acces_IA",
+        "Acces_GL",
+        "Acces_CS"
+      ],
+      "recommandations": [
+        "Reco_IA"
+      ]
+    },
+    "choix_classique": {
+      "specialite": "IA",
+      "regle": "RD7",
+      "score": 10.0,
+      "partiel": false,
+      "candidats": [
+        "IA"
+      ],
+      "justification": "IA choisie par RD7 parmi les recommandations (IA=10.0) ; priorité : intérêt coché, puis score, puis ordre IA > GL > CS."
+    }
+  },
+  {
+    "profil": {
+      "nom": "Profil test 10",
+      "algo": 14.0,
+      "prog": 14.0,
+      "maths": 14.0,
+      "interets": [
+        "CS"
+      ],
+      "niveau_interet": "Faible"
+    },
+    "defaut": {
+      "provisoire": [
+        "Acces_IA",
+        "Acces_GL",
+        "Acces_CS"
+      ],
+      "finale": [
+        "Acces_IA",
+        "Acces_GL",
+        "Acces_CS"
+      ],
+      "revisions": [],
+      "accessibles": [
+        "Acces_IA",
+        "Acces_GL",
+        "Acces_CS"
+      ],
+      "recommandations": [],
+      "details": [
+        {
+          "regle": "RD1",
+          "conclusion": "Acces_IA",
+          "precondition": "algo >= 10",
+          "provisoire": true,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": true,
+          "justification": "Acces_IA retenue par RD1 (algo >= 10)."
+        },
+        {
+          "regle": "RD2",
+          "conclusion": "Acces_GL",
+          "precondition": "prog >= 10",
+          "provisoire": true,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": true,
+          "justification": "Acces_GL retenue par RD2 (prog >= 10)."
+        },
+        {
+          "regle": "RD3",
+          "conclusion": "Acces_CS",
+          "precondition": "prog >= 10",
+          "provisoire": true,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": true,
+          "justification": "Acces_CS retenue par RD3 (prog >= 10)."
+        },
+        {
+          "regle": "RD4",
+          "conclusion": "Reco_IA",
+          "precondition": "Interet_IA et algo >= 14",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD4 non applicable : Interet_IA et algo >= 14 non établi."
+        },
+        {
+          "regle": "RD5",
+          "conclusion": "Reco_GL",
+          "precondition": "Interet_GL et prog >= 14",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD5 non applicable : Interet_GL et prog >= 14 non établi."
+        },
+        {
+          "regle": "RD6",
+          "conclusion": "Reco_CS",
+          "precondition": "Interet_CS et prog >= 14",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD6 non applicable : Interet_CS et prog >= 14 non établi."
+        }
+      ],
+      "choix": {
+        "specialite": "IA",
+        "regle": "RD8",
+        "score": 14.0,
+        "partiel": false,
+        "candidats": [
+          "IA",
+          "GL",
+          "CS"
+        ],
+        "justification": "IA choisie par RD8 parmi les spécialités accessibles (IA=14.0, GL=14.0, CS=14.0) ; priorité : intérêt coché, puis score, puis ordre IA > GL > CS."
+      }
+    },
+    "classique": {
+      "accessibles": [
+        "Acces_IA",
+        "Acces_GL",
+        "Acces_CS"
+      ],
+      "recommandations": []
+    },
+    "choix_classique": {
+      "specialite": "IA",
+      "regle": "RD8",
+      "score": 14.0,
+      "partiel": false,
+      "candidats": [
+        "IA",
+        "GL",
+        "CS"
+      ],
+      "justification": "IA choisie par RD8 parmi les spécialités accessibles (IA=14.0, GL=14.0, CS=14.0) ; priorité : intérêt coché, puis score, puis ordre IA > GL > CS."
+    }
+  },
+  {
+    "profil": {
+      "nom": "S1 info manquante",
+      "algo": 17,
+      "prog": null,
+      "maths": null,
+      "interets": [
+        "IA"
+      ],
+      "niveau_interet": null
+    },
+    "defaut": {
+      "provisoire": [
+        "Acces_IA",
+        "Reco_IA"
+      ],
+      "finale": [
+        "Acces_IA",
+        "Reco_IA"
+      ],
+      "revisions": [],
+      "accessibles": [
+        "Acces_IA"
+      ],
+      "recommandations": [
+        "Reco_IA"
+      ],
+      "details": [
+        {
+          "regle": "RD1",
+          "conclusion": "Acces_IA",
+          "precondition": "algo >= 10",
+          "provisoire": true,
+          "exceptions": [],
+          "hypotheses": [
+            "maths inconnue (E1a) : aucune preuve contraire",
+            "moyenne inconnue (E1b) : aucune preuve contraire"
+          ],
+          "finale": true,
+          "justification": "Acces_IA retenue par RD1 (algo >= 10). Hypothèses : maths inconnue (E1a) : aucune preuve contraire ; moyenne inconnue (E1b) : aucune preuve contraire."
+        },
+        {
+          "regle": "RD2",
+          "conclusion": "Acces_GL",
+          "precondition": "prog >= 10",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD2 non applicable : prog >= 10 non établi."
+        },
+        {
+          "regle": "RD3",
+          "conclusion": "Acces_CS",
+          "precondition": "prog >= 10",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD3 non applicable : prog >= 10 non établi."
+        },
+        {
+          "regle": "RD4",
+          "conclusion": "Reco_IA",
+          "precondition": "Interet_IA et algo >= 14",
+          "provisoire": true,
+          "exceptions": [],
+          "hypotheses": [
+            "maths inconnue (E4a) : aucune preuve contraire",
+            "moyenne inconnue (E4b) : aucune preuve contraire"
+          ],
+          "finale": true,
+          "justification": "Reco_IA retenue par RD4 (Interet_IA et algo >= 14). Hypothèses : maths inconnue (E4a) : aucune preuve contraire ; moyenne inconnue (E4b) : aucune preuve contraire."
+        },
+        {
+          "regle": "RD5",
+          "conclusion": "Reco_GL",
+          "precondition": "Interet_GL et prog >= 14",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD5 non applicable : Interet_GL et prog >= 14 non établi."
+        },
+        {
+          "regle": "RD6",
+          "conclusion": "Reco_CS",
+          "precondition": "Interet_CS et prog >= 14",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD6 non applicable : Interet_CS et prog >= 14 non établi."
+        }
+      ],
+      "choix": {
+        "specialite": "IA",
+        "regle": "RD7",
+        "score": 17.0,
+        "partiel": true,
+        "candidats": [
+          "IA"
+        ],
+        "justification": "IA choisie par RD7 parmi les recommandations (IA=17.0) ; priorité : intérêt coché, puis score, puis ordre IA > GL > CS. Score partiel : une note du module est inconnue (hypothèse)."
+      }
+    },
+    "classique": null,
+    "choix_classique": null
+  },
+  {
+    "profil": {
+      "nom": "S2 revision maths",
+      "algo": 17,
+      "prog": null,
+      "maths": 5,
+      "interets": [
+        "IA"
+      ],
+      "niveau_interet": null
+    },
+    "defaut": {
+      "provisoire": [
+        "Acces_IA",
+        "Reco_IA"
+      ],
+      "finale": [],
+      "revisions": [
+        "Acces_IA",
+        "Reco_IA"
+      ],
+      "accessibles": [],
+      "recommandations": [],
+      "details": [
+        {
+          "regle": "RD1",
+          "conclusion": "Acces_IA",
+          "precondition": "algo >= 10",
+          "provisoire": true,
+          "exceptions": [
+            {
+              "id": "E1a",
+              "condition": "maths < 10",
+              "valeur": 5.0
+            }
+          ],
+          "hypotheses": [
+            "moyenne inconnue (E1b) : aucune preuve contraire"
+          ],
+          "finale": false,
+          "justification": "Acces_IA conclue provisoirement par RD1, puis RETIRÉE (révision) : exception E1a (maths < 10, valeur 5.0)."
+        },
+        {
+          "regle": "RD2",
+          "conclusion": "Acces_GL",
+          "precondition": "prog >= 10",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD2 non applicable : prog >= 10 non établi."
+        },
+        {
+          "regle": "RD3",
+          "conclusion": "Acces_CS",
+          "precondition": "prog >= 10",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD3 non applicable : prog >= 10 non établi."
+        },
+        {
+          "regle": "RD4",
+          "conclusion": "Reco_IA",
+          "precondition": "Interet_IA et algo >= 14",
+          "provisoire": true,
+          "exceptions": [
+            {
+              "id": "E4a",
+              "condition": "maths < 14",
+              "valeur": 5.0
+            }
+          ],
+          "hypotheses": [
+            "moyenne inconnue (E4b) : aucune preuve contraire"
+          ],
+          "finale": false,
+          "justification": "Reco_IA conclue provisoirement par RD4, puis RETIRÉE (révision) : exception E4a (maths < 14, valeur 5.0)."
+        },
+        {
+          "regle": "RD5",
+          "conclusion": "Reco_GL",
+          "precondition": "Interet_GL et prog >= 14",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD5 non applicable : Interet_GL et prog >= 14 non établi."
+        },
+        {
+          "regle": "RD6",
+          "conclusion": "Reco_CS",
+          "precondition": "Interet_CS et prog >= 14",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD6 non applicable : Interet_CS et prog >= 14 non établi."
+        }
+      ],
+      "choix": {
+        "specialite": null,
+        "regle": null,
+        "score": null,
+        "partiel": false,
+        "candidats": [],
+        "justification": "Aucun choix : aucune spécialité accessible ou recommandée ne subsiste après révision (RD9)."
+      }
+    },
+    "classique": null,
+    "choix_classique": null
+  },
+  {
+    "profil": {
+      "nom": "S3 revision algo",
+      "algo": 6,
+      "prog": 16,
+      "maths": null,
+      "interets": [
+        "GL"
+      ],
+      "niveau_interet": null
+    },
+    "defaut": {
+      "provisoire": [
+        "Acces_GL",
+        "Acces_CS",
+        "Reco_GL"
+      ],
+      "finale": [
+        "Acces_CS"
+      ],
+      "revisions": [
+        "Acces_GL",
+        "Reco_GL"
+      ],
+      "accessibles": [
+        "Acces_CS"
+      ],
+      "recommandations": [],
+      "details": [
+        {
+          "regle": "RD1",
+          "conclusion": "Acces_IA",
+          "precondition": "algo >= 10",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD1 non applicable : algo >= 10 non établi."
+        },
+        {
+          "regle": "RD2",
+          "conclusion": "Acces_GL",
+          "precondition": "prog >= 10",
+          "provisoire": true,
+          "exceptions": [
+            {
+              "id": "E2a",
+              "condition": "algo < 10",
+              "valeur": 6.0
+            }
+          ],
+          "hypotheses": [
+            "moyenne inconnue (E2b) : aucune preuve contraire"
+          ],
+          "finale": false,
+          "justification": "Acces_GL conclue provisoirement par RD2, puis RETIRÉE (révision) : exception E2a (algo < 10, valeur 6.0)."
+        },
+        {
+          "regle": "RD3",
+          "conclusion": "Acces_CS",
+          "precondition": "prog >= 10",
+          "provisoire": true,
+          "exceptions": [],
+          "hypotheses": [
+            "moyenne inconnue (E3) : aucune preuve contraire"
+          ],
+          "finale": true,
+          "justification": "Acces_CS retenue par RD3 (prog >= 10). Hypothèses : moyenne inconnue (E3) : aucune preuve contraire."
+        },
+        {
+          "regle": "RD4",
+          "conclusion": "Reco_IA",
+          "precondition": "Interet_IA et algo >= 14",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD4 non applicable : Interet_IA et algo >= 14 non établi."
+        },
+        {
+          "regle": "RD5",
+          "conclusion": "Reco_GL",
+          "precondition": "Interet_GL et prog >= 14",
+          "provisoire": true,
+          "exceptions": [
+            {
+              "id": "E5a",
+              "condition": "algo < 14",
+              "valeur": 6.0
+            }
+          ],
+          "hypotheses": [
+            "moyenne inconnue (E5b) : aucune preuve contraire"
+          ],
+          "finale": false,
+          "justification": "Reco_GL conclue provisoirement par RD5, puis RETIRÉE (révision) : exception E5a (algo < 14, valeur 6.0)."
+        },
+        {
+          "regle": "RD6",
+          "conclusion": "Reco_CS",
+          "precondition": "Interet_CS et prog >= 14",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD6 non applicable : Interet_CS et prog >= 14 non établi."
+        }
+      ],
+      "choix": {
+        "specialite": "CS",
+        "regle": "RD8",
+        "score": 11.0,
+        "partiel": false,
+        "candidats": [
+          "CS"
+        ],
+        "justification": "CS choisie par RD8 parmi les spécialités accessibles (CS=11.0) ; priorité : intérêt coché, puis score, puis ordre IA > GL > CS."
+      }
+    },
+    "classique": null,
+    "choix_classique": null
+  },
+  {
+    "profil": {
+      "nom": "S4 aucune note",
+      "algo": null,
+      "prog": null,
+      "maths": null,
+      "interets": [
+        "IA"
+      ],
+      "niveau_interet": null
+    },
+    "defaut": {
+      "provisoire": [],
+      "finale": [],
+      "revisions": [],
+      "accessibles": [],
+      "recommandations": [],
+      "details": [
+        {
+          "regle": "RD1",
+          "conclusion": "Acces_IA",
+          "precondition": "algo >= 10",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD1 non applicable : algo >= 10 non établi."
+        },
+        {
+          "regle": "RD2",
+          "conclusion": "Acces_GL",
+          "precondition": "prog >= 10",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD2 non applicable : prog >= 10 non établi."
+        },
+        {
+          "regle": "RD3",
+          "conclusion": "Acces_CS",
+          "precondition": "prog >= 10",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD3 non applicable : prog >= 10 non établi."
+        },
+        {
+          "regle": "RD4",
+          "conclusion": "Reco_IA",
+          "precondition": "Interet_IA et algo >= 14",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD4 non applicable : Interet_IA et algo >= 14 non établi."
+        },
+        {
+          "regle": "RD5",
+          "conclusion": "Reco_GL",
+          "precondition": "Interet_GL et prog >= 14",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD5 non applicable : Interet_GL et prog >= 14 non établi."
+        },
+        {
+          "regle": "RD6",
+          "conclusion": "Reco_CS",
+          "precondition": "Interet_CS et prog >= 14",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD6 non applicable : Interet_CS et prog >= 14 non établi."
+        }
+      ],
+      "choix": {
+        "specialite": null,
+        "regle": null,
+        "score": null,
+        "partiel": false,
+        "candidats": [],
+        "justification": "Aucun choix : aucune spécialité accessible ou recommandée ne subsiste après révision (RD9)."
+      }
+    },
+    "classique": null,
+    "choix_classique": null
+  },
+  {
+    "profil": {
+      "nom": "S5 revision complete",
+      "algo": 2,
+      "prog": 15,
+      "maths": 3,
+      "interets": [
+        "CS"
+      ],
+      "niveau_interet": null
+    },
+    "defaut": {
+      "provisoire": [
+        "Acces_GL",
+        "Acces_CS",
+        "Reco_CS"
+      ],
+      "finale": [],
+      "revisions": [
+        "Acces_GL",
+        "Acces_CS",
+        "Reco_CS"
+      ],
+      "accessibles": [],
+      "recommandations": [],
+      "details": [
+        {
+          "regle": "RD1",
+          "conclusion": "Acces_IA",
+          "precondition": "algo >= 10",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD1 non applicable : algo >= 10 non établi."
+        },
+        {
+          "regle": "RD2",
+          "conclusion": "Acces_GL",
+          "precondition": "prog >= 10",
+          "provisoire": true,
+          "exceptions": [
+            {
+              "id": "E2a",
+              "condition": "algo < 10",
+              "valeur": 2.0
+            },
+            {
+              "id": "E2b",
+              "condition": "moyenne < 10",
+              "valeur": 6.67
+            }
+          ],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "Acces_GL conclue provisoirement par RD2, puis RETIRÉE (révision) : exception E2a (algo < 10, valeur 2.0), E2b (moyenne < 10, valeur 6.67)."
+        },
+        {
+          "regle": "RD3",
+          "conclusion": "Acces_CS",
+          "precondition": "prog >= 10",
+          "provisoire": true,
+          "exceptions": [
+            {
+              "id": "E3",
+              "condition": "moyenne < 10",
+              "valeur": 6.67
+            }
+          ],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "Acces_CS conclue provisoirement par RD3, puis RETIRÉE (révision) : exception E3 (moyenne < 10, valeur 6.67)."
+        },
+        {
+          "regle": "RD4",
+          "conclusion": "Reco_IA",
+          "precondition": "Interet_IA et algo >= 14",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD4 non applicable : Interet_IA et algo >= 14 non établi."
+        },
+        {
+          "regle": "RD5",
+          "conclusion": "Reco_GL",
+          "precondition": "Interet_GL et prog >= 14",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD5 non applicable : Interet_GL et prog >= 14 non établi."
+        },
+        {
+          "regle": "RD6",
+          "conclusion": "Reco_CS",
+          "precondition": "Interet_CS et prog >= 14",
+          "provisoire": true,
+          "exceptions": [
+            {
+              "id": "E6",
+              "condition": "moyenne < 10",
+              "valeur": 6.67
+            }
+          ],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "Reco_CS conclue provisoirement par RD6, puis RETIRÉE (révision) : exception E6 (moyenne < 10, valeur 6.67)."
+        }
+      ],
+      "choix": {
+        "specialite": null,
+        "regle": null,
+        "score": null,
+        "partiel": false,
+        "candidats": [],
+        "justification": "Aucun choix : aucune spécialité accessible ou recommandée ne subsiste après révision (RD9)."
+      }
+    },
+    "classique": {
+      "accessibles": [],
+      "recommandations": []
+    },
+    "choix_classique": {
+      "specialite": null,
+      "regle": null,
+      "score": null,
+      "partiel": false,
+      "candidats": [],
+      "justification": "Aucun choix : aucune spécialité accessible ou recommandée ne subsiste après révision (RD9)."
+    }
+  },
+  {
+    "profil": {
+      "nom": "S6 maths faible, CS",
+      "algo": null,
+      "prog": 16,
+      "maths": 4,
+      "interets": [
+        "CS"
+      ],
+      "niveau_interet": null
+    },
+    "defaut": {
+      "provisoire": [
+        "Acces_GL",
+        "Acces_CS",
+        "Reco_CS"
+      ],
+      "finale": [
+        "Acces_GL",
+        "Acces_CS",
+        "Reco_CS"
+      ],
+      "revisions": [],
+      "accessibles": [
+        "Acces_GL",
+        "Acces_CS"
+      ],
+      "recommandations": [
+        "Reco_CS"
+      ],
+      "details": [
+        {
+          "regle": "RD1",
+          "conclusion": "Acces_IA",
+          "precondition": "algo >= 10",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD1 non applicable : algo >= 10 non établi."
+        },
+        {
+          "regle": "RD2",
+          "conclusion": "Acces_GL",
+          "precondition": "prog >= 10",
+          "provisoire": true,
+          "exceptions": [],
+          "hypotheses": [
+            "algo inconnue (E2a) : aucune preuve contraire",
+            "moyenne inconnue (E2b) : aucune preuve contraire"
+          ],
+          "finale": true,
+          "justification": "Acces_GL retenue par RD2 (prog >= 10). Hypothèses : algo inconnue (E2a) : aucune preuve contraire ; moyenne inconnue (E2b) : aucune preuve contraire."
+        },
+        {
+          "regle": "RD3",
+          "conclusion": "Acces_CS",
+          "precondition": "prog >= 10",
+          "provisoire": true,
+          "exceptions": [],
+          "hypotheses": [
+            "moyenne inconnue (E3) : aucune preuve contraire"
+          ],
+          "finale": true,
+          "justification": "Acces_CS retenue par RD3 (prog >= 10). Hypothèses : moyenne inconnue (E3) : aucune preuve contraire."
+        },
+        {
+          "regle": "RD4",
+          "conclusion": "Reco_IA",
+          "precondition": "Interet_IA et algo >= 14",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD4 non applicable : Interet_IA et algo >= 14 non établi."
+        },
+        {
+          "regle": "RD5",
+          "conclusion": "Reco_GL",
+          "precondition": "Interet_GL et prog >= 14",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD5 non applicable : Interet_GL et prog >= 14 non établi."
+        },
+        {
+          "regle": "RD6",
+          "conclusion": "Reco_CS",
+          "precondition": "Interet_CS et prog >= 14",
+          "provisoire": true,
+          "exceptions": [],
+          "hypotheses": [
+            "moyenne inconnue (E6) : aucune preuve contraire"
+          ],
+          "finale": true,
+          "justification": "Reco_CS retenue par RD6 (Interet_CS et prog >= 14). Hypothèses : moyenne inconnue (E6) : aucune preuve contraire."
+        }
+      ],
+      "choix": {
+        "specialite": "CS",
+        "regle": "RD7",
+        "score": 16.0,
+        "partiel": true,
+        "candidats": [
+          "CS"
+        ],
+        "justification": "CS choisie par RD7 parmi les recommandations (CS=16.0) ; priorité : intérêt coché, puis score, puis ordre IA > GL > CS. Score partiel : une note du module est inconnue (hypothèse)."
+      }
+    },
+    "classique": null,
+    "choix_classique": null
+  },
+  {
+    "profil": {
+      "nom": "S7 sans interet",
+      "algo": 12,
+      "prog": 12,
+      "maths": null,
+      "interets": [],
+      "niveau_interet": null
+    },
+    "defaut": {
+      "provisoire": [
+        "Acces_IA",
+        "Acces_GL",
+        "Acces_CS"
+      ],
+      "finale": [
+        "Acces_IA",
+        "Acces_GL",
+        "Acces_CS"
+      ],
+      "revisions": [],
+      "accessibles": [
+        "Acces_IA",
+        "Acces_GL",
+        "Acces_CS"
+      ],
+      "recommandations": [],
+      "details": [
+        {
+          "regle": "RD1",
+          "conclusion": "Acces_IA",
+          "precondition": "algo >= 10",
+          "provisoire": true,
+          "exceptions": [],
+          "hypotheses": [
+            "maths inconnue (E1a) : aucune preuve contraire",
+            "moyenne inconnue (E1b) : aucune preuve contraire"
+          ],
+          "finale": true,
+          "justification": "Acces_IA retenue par RD1 (algo >= 10). Hypothèses : maths inconnue (E1a) : aucune preuve contraire ; moyenne inconnue (E1b) : aucune preuve contraire."
+        },
+        {
+          "regle": "RD2",
+          "conclusion": "Acces_GL",
+          "precondition": "prog >= 10",
+          "provisoire": true,
+          "exceptions": [],
+          "hypotheses": [
+            "moyenne inconnue (E2b) : aucune preuve contraire"
+          ],
+          "finale": true,
+          "justification": "Acces_GL retenue par RD2 (prog >= 10). Hypothèses : moyenne inconnue (E2b) : aucune preuve contraire."
+        },
+        {
+          "regle": "RD3",
+          "conclusion": "Acces_CS",
+          "precondition": "prog >= 10",
+          "provisoire": true,
+          "exceptions": [],
+          "hypotheses": [
+            "moyenne inconnue (E3) : aucune preuve contraire"
+          ],
+          "finale": true,
+          "justification": "Acces_CS retenue par RD3 (prog >= 10). Hypothèses : moyenne inconnue (E3) : aucune preuve contraire."
+        },
+        {
+          "regle": "RD4",
+          "conclusion": "Reco_IA",
+          "precondition": "Interet_IA et algo >= 14",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD4 non applicable : Interet_IA et algo >= 14 non établi."
+        },
+        {
+          "regle": "RD5",
+          "conclusion": "Reco_GL",
+          "precondition": "Interet_GL et prog >= 14",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD5 non applicable : Interet_GL et prog >= 14 non établi."
+        },
+        {
+          "regle": "RD6",
+          "conclusion": "Reco_CS",
+          "precondition": "Interet_CS et prog >= 14",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD6 non applicable : Interet_CS et prog >= 14 non établi."
+        }
+      ],
+      "choix": {
+        "specialite": "IA",
+        "regle": "RD8",
+        "score": 12.0,
+        "partiel": true,
+        "candidats": [
+          "IA",
+          "GL",
+          "CS"
+        ],
+        "justification": "IA choisie par RD8 parmi les spécialités accessibles (IA=12.0, GL=12.0, CS=12.0) ; priorité : intérêt coché, puis score, puis ordre IA > GL > CS. Score partiel : une note du module est inconnue (hypothèse)."
+      }
+    },
+    "classique": null,
+    "choix_classique": null
+  },
+  {
+    "profil": {
+      "nom": "S8 cas limite 10",
+      "algo": 10,
+      "prog": null,
+      "maths": 10,
+      "interets": [
+        "IA"
+      ],
+      "niveau_interet": null
+    },
+    "defaut": {
+      "provisoire": [
+        "Acces_IA"
+      ],
+      "finale": [
+        "Acces_IA"
+      ],
+      "revisions": [],
+      "accessibles": [
+        "Acces_IA"
+      ],
+      "recommandations": [],
+      "details": [
+        {
+          "regle": "RD1",
+          "conclusion": "Acces_IA",
+          "precondition": "algo >= 10",
+          "provisoire": true,
+          "exceptions": [],
+          "hypotheses": [
+            "moyenne inconnue (E1b) : aucune preuve contraire"
+          ],
+          "finale": true,
+          "justification": "Acces_IA retenue par RD1 (algo >= 10). Hypothèses : moyenne inconnue (E1b) : aucune preuve contraire."
+        },
+        {
+          "regle": "RD2",
+          "conclusion": "Acces_GL",
+          "precondition": "prog >= 10",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD2 non applicable : prog >= 10 non établi."
+        },
+        {
+          "regle": "RD3",
+          "conclusion": "Acces_CS",
+          "precondition": "prog >= 10",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD3 non applicable : prog >= 10 non établi."
+        },
+        {
+          "regle": "RD4",
+          "conclusion": "Reco_IA",
+          "precondition": "Interet_IA et algo >= 14",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD4 non applicable : Interet_IA et algo >= 14 non établi."
+        },
+        {
+          "regle": "RD5",
+          "conclusion": "Reco_GL",
+          "precondition": "Interet_GL et prog >= 14",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD5 non applicable : Interet_GL et prog >= 14 non établi."
+        },
+        {
+          "regle": "RD6",
+          "conclusion": "Reco_CS",
+          "precondition": "Interet_CS et prog >= 14",
+          "provisoire": false,
+          "exceptions": [],
+          "hypotheses": [],
+          "finale": false,
+          "justification": "RD6 non applicable : Interet_CS et prog >= 14 non établi."
+        }
+      ],
+      "choix": {
+        "specialite": "IA",
+        "regle": "RD8",
+        "score": 10.0,
+        "partiel": false,
+        "candidats": [
+          "IA"
+        ],
+        "justification": "IA choisie par RD8 parmi les spécialités accessibles (IA=10.0) ; priorité : intérêt coché, puis score, puis ordre IA > GL > CS."
+      }
+    },
+    "classique": null,
+    "choix_classique": null
+  }
+]

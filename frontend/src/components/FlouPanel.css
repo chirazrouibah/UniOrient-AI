@@ -1,0 +1,201 @@
+.flou-panel h4 {
+  margin: 18px 0 6px;
+  color: var(--text);
+}
+
+.flou-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0 16px;
+}
+
+.flou-tab {
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 2px solid var(--muted);
+  background: var(--card);
+  color: var(--text);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.flou-tab-active {
+  border-color: var(--accent-1);
+  background: linear-gradient(90deg, var(--accent-1), var(--accent-2));
+  color: #fff;
+}
+
+.flou-charts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+  margin-bottom: 8px;
+}
+
+.flou-chart {
+  margin: 0;
+  padding: 12px;
+  border: 2px solid var(--muted);
+  border-radius: 14px;
+  background: var(--card);
+}
+
+.flou-chart figcaption {
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: var(--text);
+}
+
+.flou-chart svg {
+  width: 100%;
+  height: auto;
+}
+
+.flou-axis {
+  stroke: var(--text);
+  stroke-width: 1.5;
+}
+
+.flou-tick {
+  fill: var(--text);
+  font-size: 11px;
+}
+
+.flou-legend {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 6px;
+  font-size: 0.85rem;
+  color: var(--text);
+}
+
+.flou-legend i {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin-right: 6px;
+  vertical-align: middle;
+}
+
+.flou-degre {
+  display: grid;
+  gap: 4px;
+  min-width: 120px;
+}
+
+.flou-degre strong {
+  color: var(--text);
+}
+
+.flou-bar {
+  height: 10px;
+  border-radius: 999px;
+  background: rgba(127, 127, 127, 0.25);
+  overflow: hidden;
+}
+
+.flou-bar span {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--accent-1), var(--accent-2));
+}
+
+.flou-interp {
+  font-size: 0.85rem;
+  color: var(--text);
+}
+
+.flou-choisi {
+  display: inline-block;
+  margin-top: 4px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1.5px solid var(--accent-3);
+  color: var(--text);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.flou-detail {
+  display: grid;
+  gap: 12px;
+  padding: 8px 0;
+}
+
+.flou-detail-bloc,
+.flou-result {
+  padding: 12px 14px;
+  border: 2px solid var(--muted);
+  border-radius: 14px;
+  background: var(--card);
+  color: var(--text);
+}
+
+.flou-rules {
+  margin: 6px 0 0;
+  padding-left: 18px;
+  color: var(--text);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.flou-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.flou-form label {
+  display: grid;
+  gap: 6px;
+  color: var(--text);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.flou-form input[type='number'] {
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 2px solid var(--muted);
+  background: var(--card);
+  color: var(--text);
+  font: inherit;
+}
+
+.flou-checks {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+  color: var(--text);
+  font-weight: 600;
+}
+
+.flou-checks label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.flou-result-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+  margin-top: 16px;
+}
+
+.flou-result {
+  display: grid;
+  gap: 8px;
+}
+
+.flou-result-best {
+  border-color: #10b981;
+  background: rgba(16, 185, 129, 0.12);
+}

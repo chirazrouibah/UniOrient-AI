@@ -1,0 +1,120 @@
+/* Rapport : mise en page écran dans le panneau admin, puis mise en page d'impression A4.
+   À l'impression, seule la zone .rapport-document est visible (le menu et l'en-tête ne sont pas imprimés). */
+
+.rapport-panel {
+  /* .panel-body est une grille : la colonne ne doit pas grandir avec le tableau (défilement dans le tableau) */
+  grid-template-columns: minmax(0, 1fr);
+  min-width: 0;
+}
+
+.rapport-document {
+  min-width: 0;
+}
+
+.rapport-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.rapport-actions .panel-hint {
+  margin: 0;
+}
+
+.rapport-titre h3 {
+  margin: 0 0 4px;
+}
+
+.rapport-section {
+  margin: 18px 0;
+}
+
+.rapport-section h4 {
+  margin: 0 0 8px;
+  font-size: 1.05rem;
+  break-after: avoid;
+}
+
+.rapport-section p {
+  margin: 0 0 8px;
+  line-height: 1.55;
+}
+
+.rapport-document .admin-table tbody td {
+  min-width: 180px;
+}
+
+.rapport-document .comparaison-texte {
+  font-size: 0.88rem;
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm 15mm;
+  }
+
+  body * {
+    visibility: hidden !important;
+  }
+
+  .rapport-document,
+  .rapport-document * {
+    visibility: visible !important;
+  }
+
+  .rapport-document {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background: #fff !important;
+  }
+
+  .rapport-document * {
+    color: #000 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+
+  .rapport-document h3 {
+    font-size: 15pt;
+  }
+
+  .rapport-document h4 {
+    font-size: 12pt;
+  }
+
+  .rapport-document p {
+    font-size: 10pt;
+    margin: 0 0 6px;
+  }
+
+  .rapport-section {
+    margin: 12px 0;
+  }
+
+  .rapport-document .admin-table {
+    border-spacing: 0;
+  }
+
+  .rapport-document .admin-table thead th {
+    font-size: 8.5pt;
+  }
+
+  .rapport-document .admin-table tbody td {
+    border: 1px solid #777 !important;
+    padding: 5px !important;
+    border-radius: 0 !important;
+  }
+
+  .rapport-document .comparaison-texte {
+    font-size: 8.5pt;
+    margin: 0 0 4px;
+  }
+}

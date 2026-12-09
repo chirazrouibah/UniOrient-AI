@@ -1,0 +1,8 @@
+/* Le conteneur .admin-table-wrap gère le défilement horizontal sur téléphone. */
+.orientation-panel .admin-table tbody td {
+  min-width: 160px;
+}
+
+.orientation-panel .admin-table tbody td:first-child {
+  min-width: 170px;
+}
