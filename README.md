@@ -79,6 +79,17 @@ frontend/
 - **Frontend:** React and Vite.
 - **Database:** MySQL, with tables for users, interests, grades, and the saved fuzzy-logic and orientation results.
 
+## Test accounts
+
+| Role | Email |
+|------|-------|
+| Administrator | admin@uniorient.local |
+| Professor (Algorithmics) | prof.algorithmique@uniorient.local |
+| Professor (Programming) | prof.programmation@uniorient.local |
+| Professor (Mathematics) | prof.mathematiques@uniorient.local |
+
+The passwords are not stored in this repository. Ask the project authors for them, or create your own accounts with the commands in the Setup section.
+
 ## Setup
 
 ### 1. Database (MySQL via XAMPP)
