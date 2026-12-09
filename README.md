@@ -1,4 +1,8 @@
-# UniOrient-AI : projet complet
+# UniOrient-AI : plateforme d'orientation universitaire
+
+UniOrient-AI est une plateforme web d'aide à l'orientation universitaire. À partir des notes et des intérêts de l'étudiant, elle recommande une spécialité (Intelligence Artificielle, Génie Logiciel ou Cybersécurité) avec trois méthodes de raisonnement : la logique classique, le raisonnement par défaut et la logique floue. Les résultats sont des recommandations d'orientation, et non des décisions officielles d'admission.
+
+Projet de TP final RCR 2026, réalisé par **Amani Boukercha** et **Chiraz Rouibah**.
 
 Ce dossier contient tout le projet :
 - backend/ : API FastAPI (app/), moteur RCR (rcr/), scripts SQL (db/schema.sql et db/01_niveau_et_etudiants_test.sql)
